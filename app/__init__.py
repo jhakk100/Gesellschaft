@@ -1,0 +1,1 @@
+"""Gesellschaft local application."""

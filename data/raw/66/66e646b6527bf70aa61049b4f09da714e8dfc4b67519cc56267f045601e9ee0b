@@ -1,0 +1,25 @@
+{
+  "dataList": [
+    {
+      "id": "Combustion"
+    },
+    {
+      "id": "Laceration"
+    },
+    {
+      "id": "Vibration"
+    },
+    {
+      "id": "Burst"
+    },
+    {
+      "id": "Sinking"
+    },
+    {
+      "id": "Breath"
+    },
+    {
+      "id": "Charge"
+    }
+  ]
+}

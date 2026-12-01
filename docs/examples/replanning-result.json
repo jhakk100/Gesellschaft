@@ -1,0 +1,1062 @@
+{
+  "synthetic_only": true,
+  "analysis": {
+    "burn": 2,
+    "rupture": 1
+  },
+  "initial": {
+    "best": {
+      "actions": [
+        [
+          "buy",
+          "ember"
+        ],
+        [
+          "enhance",
+          "ember"
+        ]
+      ],
+      "score": 6,
+      "coins": 0,
+      "gifts": {
+        "ember": 1
+      }
+    },
+    "all_sequences": [
+      {
+        "actions": [
+          [
+            "buy",
+            "ember"
+          ],
+          [
+            "enhance",
+            "ember"
+          ]
+        ],
+        "score": 6,
+        "coins": 0,
+        "gifts": {
+          "ember": 1
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "ember"
+          ],
+          [
+            "buy",
+            "seed"
+          ]
+        ],
+        "score": 5,
+        "coins": 0,
+        "gifts": {
+          "ember": 0,
+          "seed": 0
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "seed"
+          ],
+          [
+            "buy",
+            "ember"
+          ]
+        ],
+        "score": 5,
+        "coins": 0,
+        "gifts": {
+          "seed": 0,
+          "ember": 0
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "ember"
+          ]
+        ],
+        "score": 3,
+        "coins": 2,
+        "gifts": {
+          "ember": 0
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "seed"
+          ]
+        ],
+        "score": 2,
+        "coins": 2,
+        "gifts": {
+          "seed": 0
+        }
+      },
+      {
+        "actions": [],
+        "score": 0,
+        "coins": 4,
+        "gifts": {}
+      }
+    ],
+    "search": {
+      "method": "exhaustive",
+      "candidate_scope": "synthetic fixed shop: buy ember/seed, enhance ember, synthesize crown; stopping allowed",
+      "max_depth": 2,
+      "evaluated_sequences": 6,
+      "approximate": false
+    }
+  },
+  "unexpected_acquisition": {
+    "best": {
+      "actions": [
+        [
+          "buy",
+          "seed"
+        ],
+        [
+          "synthesize",
+          "crown"
+        ]
+      ],
+      "score": 10,
+      "coins": 1,
+      "gifts": {
+        "crown": 0
+      }
+    },
+    "all_sequences": [
+      {
+        "actions": [
+          [
+            "buy",
+            "seed"
+          ],
+          [
+            "synthesize",
+            "crown"
+          ]
+        ],
+        "score": 10,
+        "coins": 1,
+        "gifts": {
+          "crown": 0
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "ember"
+          ],
+          [
+            "enhance",
+            "ember"
+          ]
+        ],
+        "score": 6,
+        "coins": 0,
+        "gifts": {
+          "token": 0,
+          "ember": 1
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "ember"
+          ],
+          [
+            "buy",
+            "seed"
+          ]
+        ],
+        "score": 5,
+        "coins": 0,
+        "gifts": {
+          "token": 0,
+          "ember": 0,
+          "seed": 0
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "seed"
+          ],
+          [
+            "buy",
+            "ember"
+          ]
+        ],
+        "score": 5,
+        "coins": 0,
+        "gifts": {
+          "token": 0,
+          "seed": 0,
+          "ember": 0
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "ember"
+          ]
+        ],
+        "score": 3,
+        "coins": 2,
+        "gifts": {
+          "token": 0,
+          "ember": 0
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "seed"
+          ]
+        ],
+        "score": 2,
+        "coins": 2,
+        "gifts": {
+          "token": 0,
+          "seed": 0
+        }
+      },
+      {
+        "actions": [],
+        "score": 0,
+        "coins": 4,
+        "gifts": {
+          "token": 0
+        }
+      }
+    ],
+    "search": {
+      "method": "exhaustive",
+      "candidate_scope": "synthetic fixed shop: buy ember/seed, enhance ember, synthesize crown; stopping allowed",
+      "max_depth": 2,
+      "evaluated_sequences": 7,
+      "approximate": false
+    }
+  },
+  "missed_target": {
+    "best": {
+      "actions": [
+        [
+          "buy",
+          "ember"
+        ],
+        [
+          "enhance",
+          "ember"
+        ]
+      ],
+      "score": 6,
+      "coins": 0,
+      "gifts": {
+        "inert": 0,
+        "ember": 1
+      }
+    },
+    "all_sequences": [
+      {
+        "actions": [
+          [
+            "buy",
+            "ember"
+          ],
+          [
+            "enhance",
+            "ember"
+          ]
+        ],
+        "score": 6,
+        "coins": 0,
+        "gifts": {
+          "inert": 0,
+          "ember": 1
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "ember"
+          ],
+          [
+            "buy",
+            "seed"
+          ]
+        ],
+        "score": 5,
+        "coins": 0,
+        "gifts": {
+          "inert": 0,
+          "ember": 0,
+          "seed": 0
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "seed"
+          ],
+          [
+            "buy",
+            "ember"
+          ]
+        ],
+        "score": 5,
+        "coins": 0,
+        "gifts": {
+          "inert": 0,
+          "seed": 0,
+          "ember": 0
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "ember"
+          ]
+        ],
+        "score": 3,
+        "coins": 2,
+        "gifts": {
+          "inert": 0,
+          "ember": 0
+        }
+      },
+      {
+        "actions": [
+          [
+            "buy",
+            "seed"
+          ]
+        ],
+        "score": 2,
+        "coins": 2,
+        "gifts": {
+          "inert": 0,
+          "seed": 0
+        }
+      },
+      {
+        "actions": [],
+        "score": 0,
+        "coins": 4,
+        "gifts": {
+          "inert": 0
+        }
+      }
+    ],
+    "search": {
+      "method": "exhaustive",
+      "candidate_scope": "synthetic fixed shop: buy ember/seed, enhance ember, synthesize crown; stopping allowed",
+      "max_depth": 2,
+      "evaluated_sequences": 6,
+      "approximate": false
+    }
+  },
+  "unknown_probability": {
+    "status": "unknown",
+    "value": null
+  },
+  "checks": {
+    "impossible_actions_rejected": 2,
+    "source_state_preserved": true,
+    "mixed_rules_rejected": true
+  },
+  "bundle": {
+    "schema_version": "0.1",
+    "dataset": {
+      "data_version": "synthetic-data-1",
+      "ruleset_version": "synthetic-rules-1",
+      "source_snapshot_ids": [
+        "synthetic-fixture-1"
+      ],
+      "status": "synthetic"
+    },
+    "deck": {
+      "deck_revision_id": "synthetic-deck-1",
+      "mode": "synthetic",
+      "data_version": "synthetic-data-1",
+      "ruleset_version": "synthetic-rules-1",
+      "validation_level": "synthetic",
+      "members": [
+        {
+          "sinner_id": "A",
+          "identity_revision_id": "identity-A",
+          "order": 1,
+          "role": "active",
+          "ego_revision_ids": [],
+          "growth": {},
+          "skills": [
+            {
+              "skill_revision_id": "skill-A",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "sinner_id": "B",
+          "identity_revision_id": "identity-B",
+          "order": 2,
+          "role": "active",
+          "ego_revision_ids": [],
+          "growth": {},
+          "skills": [
+            {
+              "skill_revision_id": "skill-B",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "sinner_id": "D",
+          "identity_revision_id": "identity-D",
+          "order": 3,
+          "role": "active",
+          "ego_revision_ids": [],
+          "growth": {},
+          "skills": [
+            {
+              "skill_revision_id": "skill-D",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "sinner_id": "C",
+          "identity_revision_id": "identity-C",
+          "order": 4,
+          "role": "reserve",
+          "ego_revision_ids": [],
+          "growth": {},
+          "skills": [
+            {
+              "skill_revision_id": "skill-C",
+              "count": 2
+            }
+          ]
+        }
+      ]
+    },
+    "states": [
+      {
+        "state_id": "initial",
+        "run_id": "synthetic-run-1",
+        "revision": 0,
+        "data_version": "synthetic-data-1",
+        "ruleset_version": "synthetic-rules-1",
+        "deck_revision_id": "synthetic-deck-1",
+        "mode": "synthetic",
+        "observation_status": "simulated",
+        "location": {
+          "node": "synthetic-shop"
+        },
+        "resources": {
+          "coins": 4
+        },
+        "gifts": [],
+        "flags": {}
+      },
+      {
+        "state_id": "initial/acquire-token",
+        "run_id": "synthetic-run-1",
+        "revision": 1,
+        "data_version": "synthetic-data-1",
+        "ruleset_version": "synthetic-rules-1",
+        "deck_revision_id": "synthetic-deck-1",
+        "mode": "synthetic",
+        "observation_status": "observed",
+        "location": {
+          "node": "synthetic-shop"
+        },
+        "resources": {
+          "coins": 4
+        },
+        "gifts": [
+          {
+            "instance_id": "instance-token",
+            "gift_revision_id": "token",
+            "upgrade": 0
+          }
+        ],
+        "flags": {}
+      },
+      {
+        "state_id": "initial/acquire-inert",
+        "run_id": "synthetic-run-1",
+        "revision": 1,
+        "data_version": "synthetic-data-1",
+        "ruleset_version": "synthetic-rules-1",
+        "deck_revision_id": "synthetic-deck-1",
+        "mode": "synthetic",
+        "observation_status": "observed",
+        "location": {
+          "node": "synthetic-shop"
+        },
+        "resources": {
+          "coins": 4
+        },
+        "gifts": [
+          {
+            "instance_id": "instance-inert",
+            "gift_revision_id": "inert",
+            "upgrade": 0
+          }
+        ],
+        "flags": {}
+      },
+      {
+        "state_id": "initial/buy-ember",
+        "run_id": "synthetic-run-1",
+        "revision": 1,
+        "data_version": "synthetic-data-1",
+        "ruleset_version": "synthetic-rules-1",
+        "deck_revision_id": "synthetic-deck-1",
+        "mode": "synthetic",
+        "observation_status": "simulated",
+        "location": {
+          "node": "synthetic-shop"
+        },
+        "resources": {
+          "coins": 2
+        },
+        "gifts": [
+          {
+            "instance_id": "instance-ember",
+            "gift_revision_id": "ember",
+            "upgrade": 0
+          }
+        ],
+        "flags": {}
+      },
+      {
+        "state_id": "initial/buy-ember/enhance-ember",
+        "run_id": "synthetic-run-1",
+        "revision": 2,
+        "data_version": "synthetic-data-1",
+        "ruleset_version": "synthetic-rules-1",
+        "deck_revision_id": "synthetic-deck-1",
+        "mode": "synthetic",
+        "observation_status": "simulated",
+        "location": {
+          "node": "synthetic-shop"
+        },
+        "resources": {
+          "coins": 0
+        },
+        "gifts": [
+          {
+            "instance_id": "instance-ember",
+            "gift_revision_id": "ember",
+            "upgrade": 1
+          }
+        ],
+        "flags": {}
+      },
+      {
+        "state_id": "initial/acquire-token/buy-seed",
+        "run_id": "synthetic-run-1",
+        "revision": 2,
+        "data_version": "synthetic-data-1",
+        "ruleset_version": "synthetic-rules-1",
+        "deck_revision_id": "synthetic-deck-1",
+        "mode": "synthetic",
+        "observation_status": "simulated",
+        "location": {
+          "node": "synthetic-shop"
+        },
+        "resources": {
+          "coins": 2
+        },
+        "gifts": [
+          {
+            "instance_id": "instance-token",
+            "gift_revision_id": "token",
+            "upgrade": 0
+          },
+          {
+            "instance_id": "instance-seed",
+            "gift_revision_id": "seed",
+            "upgrade": 0
+          }
+        ],
+        "flags": {}
+      },
+      {
+        "state_id": "initial/acquire-token/buy-seed/synthesize-crown",
+        "run_id": "synthetic-run-1",
+        "revision": 3,
+        "data_version": "synthetic-data-1",
+        "ruleset_version": "synthetic-rules-1",
+        "deck_revision_id": "synthetic-deck-1",
+        "mode": "synthetic",
+        "observation_status": "simulated",
+        "location": {
+          "node": "synthetic-shop"
+        },
+        "resources": {
+          "coins": 1
+        },
+        "gifts": [
+          {
+            "instance_id": "instance-crown",
+            "gift_revision_id": "crown",
+            "upgrade": 0
+          }
+        ],
+        "flags": {}
+      },
+      {
+        "state_id": "initial/acquire-inert/buy-ember",
+        "run_id": "synthetic-run-1",
+        "revision": 2,
+        "data_version": "synthetic-data-1",
+        "ruleset_version": "synthetic-rules-1",
+        "deck_revision_id": "synthetic-deck-1",
+        "mode": "synthetic",
+        "observation_status": "simulated",
+        "location": {
+          "node": "synthetic-shop"
+        },
+        "resources": {
+          "coins": 2
+        },
+        "gifts": [
+          {
+            "instance_id": "instance-inert",
+            "gift_revision_id": "inert",
+            "upgrade": 0
+          },
+          {
+            "instance_id": "instance-ember",
+            "gift_revision_id": "ember",
+            "upgrade": 0
+          }
+        ],
+        "flags": {}
+      },
+      {
+        "state_id": "initial/acquire-inert/buy-ember/enhance-ember",
+        "run_id": "synthetic-run-1",
+        "revision": 3,
+        "data_version": "synthetic-data-1",
+        "ruleset_version": "synthetic-rules-1",
+        "deck_revision_id": "synthetic-deck-1",
+        "mode": "synthetic",
+        "observation_status": "simulated",
+        "location": {
+          "node": "synthetic-shop"
+        },
+        "resources": {
+          "coins": 0
+        },
+        "gifts": [
+          {
+            "instance_id": "instance-inert",
+            "gift_revision_id": "inert",
+            "upgrade": 0
+          },
+          {
+            "instance_id": "instance-ember",
+            "gift_revision_id": "ember",
+            "upgrade": 1
+          }
+        ],
+        "flags": {}
+      }
+    ],
+    "actions": [
+      {
+        "action_id": "initial-action-0",
+        "kind": "buy",
+        "before_state_id": "initial",
+        "expected_revision": 0,
+        "ruleset_version": "synthetic-rules-1",
+        "parameters": {
+          "gift_revision_id": "ember"
+        },
+        "origin": "simulation"
+      },
+      {
+        "action_id": "initial-action-1",
+        "kind": "enhance",
+        "before_state_id": "initial/buy-ember",
+        "expected_revision": 1,
+        "ruleset_version": "synthetic-rules-1",
+        "parameters": {
+          "gift_revision_id": "ember"
+        },
+        "origin": "simulation"
+      },
+      {
+        "action_id": "unexpected-action-0",
+        "kind": "buy",
+        "before_state_id": "initial/acquire-token",
+        "expected_revision": 1,
+        "ruleset_version": "synthetic-rules-1",
+        "parameters": {
+          "gift_revision_id": "seed"
+        },
+        "origin": "simulation"
+      },
+      {
+        "action_id": "unexpected-action-1",
+        "kind": "synthesize",
+        "before_state_id": "initial/acquire-token/buy-seed",
+        "expected_revision": 2,
+        "ruleset_version": "synthetic-rules-1",
+        "parameters": {
+          "gift_revision_id": "crown"
+        },
+        "origin": "simulation"
+      },
+      {
+        "action_id": "missed-action-0",
+        "kind": "buy",
+        "before_state_id": "initial/acquire-inert",
+        "expected_revision": 1,
+        "ruleset_version": "synthetic-rules-1",
+        "parameters": {
+          "gift_revision_id": "ember"
+        },
+        "origin": "simulation"
+      },
+      {
+        "action_id": "missed-action-1",
+        "kind": "enhance",
+        "before_state_id": "initial/acquire-inert/buy-ember",
+        "expected_revision": 2,
+        "ruleset_version": "synthetic-rules-1",
+        "parameters": {
+          "gift_revision_id": "ember"
+        },
+        "origin": "simulation"
+      },
+      {
+        "action_id": "unexpected-observation",
+        "kind": "acquire",
+        "before_state_id": "initial",
+        "expected_revision": 0,
+        "ruleset_version": "synthetic-rules-1",
+        "parameters": {
+          "gift_revision_id": "token"
+        },
+        "origin": "user_observation"
+      },
+      {
+        "action_id": "missed-observation",
+        "kind": "acquire",
+        "before_state_id": "initial",
+        "expected_revision": 0,
+        "ruleset_version": "synthetic-rules-1",
+        "parameters": {
+          "gift_revision_id": "inert"
+        },
+        "origin": "user_observation"
+      }
+    ],
+    "transitions": [
+      {
+        "transition_id": "initial-action-0-transition",
+        "before_state_id": "initial",
+        "action_id": "initial-action-0",
+        "after_state_id": "initial/buy-ember",
+        "legality": "allowed",
+        "rule_refs": [
+          {
+            "snapshot_id": "synthetic-fixture-1",
+            "locator": "docs/examples/replanning.md",
+            "verification_status": "synthetic"
+          }
+        ],
+        "deltas": {
+          "coins": -2,
+          "gifts_before": {},
+          "gifts_after": {
+            "ember": 0
+          }
+        },
+        "outcome": "applied",
+        "errors": []
+      },
+      {
+        "transition_id": "initial-action-1-transition",
+        "before_state_id": "initial/buy-ember",
+        "action_id": "initial-action-1",
+        "after_state_id": "initial/buy-ember/enhance-ember",
+        "legality": "allowed",
+        "rule_refs": [
+          {
+            "snapshot_id": "synthetic-fixture-1",
+            "locator": "docs/examples/replanning.md",
+            "verification_status": "synthetic"
+          }
+        ],
+        "deltas": {
+          "coins": -2,
+          "gifts_before": {
+            "ember": 0
+          },
+          "gifts_after": {
+            "ember": 1
+          }
+        },
+        "outcome": "applied",
+        "errors": []
+      },
+      {
+        "transition_id": "unexpected-action-0-transition",
+        "before_state_id": "initial/acquire-token",
+        "action_id": "unexpected-action-0",
+        "after_state_id": "initial/acquire-token/buy-seed",
+        "legality": "allowed",
+        "rule_refs": [
+          {
+            "snapshot_id": "synthetic-fixture-1",
+            "locator": "docs/examples/replanning.md",
+            "verification_status": "synthetic"
+          }
+        ],
+        "deltas": {
+          "coins": -2,
+          "gifts_before": {
+            "token": 0
+          },
+          "gifts_after": {
+            "token": 0,
+            "seed": 0
+          }
+        },
+        "outcome": "applied",
+        "errors": []
+      },
+      {
+        "transition_id": "unexpected-action-1-transition",
+        "before_state_id": "initial/acquire-token/buy-seed",
+        "action_id": "unexpected-action-1",
+        "after_state_id": "initial/acquire-token/buy-seed/synthesize-crown",
+        "legality": "allowed",
+        "rule_refs": [
+          {
+            "snapshot_id": "synthetic-fixture-1",
+            "locator": "docs/examples/replanning.md",
+            "verification_status": "synthetic"
+          }
+        ],
+        "deltas": {
+          "coins": -1,
+          "gifts_before": {
+            "token": 0,
+            "seed": 0
+          },
+          "gifts_after": {
+            "crown": 0
+          }
+        },
+        "outcome": "applied",
+        "errors": []
+      },
+      {
+        "transition_id": "missed-action-0-transition",
+        "before_state_id": "initial/acquire-inert",
+        "action_id": "missed-action-0",
+        "after_state_id": "initial/acquire-inert/buy-ember",
+        "legality": "allowed",
+        "rule_refs": [
+          {
+            "snapshot_id": "synthetic-fixture-1",
+            "locator": "docs/examples/replanning.md",
+            "verification_status": "synthetic"
+          }
+        ],
+        "deltas": {
+          "coins": -2,
+          "gifts_before": {
+            "inert": 0
+          },
+          "gifts_after": {
+            "inert": 0,
+            "ember": 0
+          }
+        },
+        "outcome": "applied",
+        "errors": []
+      },
+      {
+        "transition_id": "missed-action-1-transition",
+        "before_state_id": "initial/acquire-inert/buy-ember",
+        "action_id": "missed-action-1",
+        "after_state_id": "initial/acquire-inert/buy-ember/enhance-ember",
+        "legality": "allowed",
+        "rule_refs": [
+          {
+            "snapshot_id": "synthetic-fixture-1",
+            "locator": "docs/examples/replanning.md",
+            "verification_status": "synthetic"
+          }
+        ],
+        "deltas": {
+          "coins": -2,
+          "gifts_before": {
+            "inert": 0,
+            "ember": 0
+          },
+          "gifts_after": {
+            "inert": 0,
+            "ember": 1
+          }
+        },
+        "outcome": "applied",
+        "errors": []
+      },
+      {
+        "transition_id": "unexpected-observation-transition",
+        "before_state_id": "initial",
+        "action_id": "unexpected-observation",
+        "after_state_id": "initial/acquire-token",
+        "legality": "allowed",
+        "rule_refs": [
+          {
+            "snapshot_id": "synthetic-fixture-1",
+            "locator": "docs/examples/replanning.md",
+            "verification_status": "synthetic"
+          }
+        ],
+        "deltas": {
+          "coins": 0,
+          "gifts_after": {
+            "token": 0
+          }
+        },
+        "outcome": "applied",
+        "errors": []
+      },
+      {
+        "transition_id": "missed-observation-transition",
+        "before_state_id": "initial",
+        "action_id": "missed-observation",
+        "after_state_id": "initial/acquire-inert",
+        "legality": "allowed",
+        "rule_refs": [
+          {
+            "snapshot_id": "synthetic-fixture-1",
+            "locator": "docs/examples/replanning.md",
+            "verification_status": "synthetic"
+          }
+        ],
+        "deltas": {
+          "coins": 0,
+          "gifts_after": {
+            "inert": 0
+          }
+        },
+        "outcome": "applied",
+        "errors": []
+      }
+    ],
+    "plans": [
+      {
+        "plan_id": "initial-plan",
+        "start_state_id": "initial",
+        "goal": "maximize synthetic score within 2 actions",
+        "validation_level": "synthetic",
+        "recommended_action_ids": [
+          "initial-action-0",
+          "initial-action-1"
+        ],
+        "search": {
+          "method": "exhaustive",
+          "candidate_scope": "synthetic fixed shop: buy ember/seed, enhance ember, synthesize crown; stopping allowed",
+          "max_depth": 2,
+          "evaluated_sequences": 6,
+          "approximate": false
+        },
+        "uncertainties": [
+          "No real game rules. No probabilities or damage estimates."
+        ],
+        "provenance": [
+          {
+            "snapshot_id": "synthetic-fixture-1",
+            "locator": "docs/examples/replanning.md",
+            "verification_status": "synthetic"
+          }
+        ]
+      },
+      {
+        "plan_id": "unexpected-plan",
+        "start_state_id": "initial/acquire-token",
+        "goal": "maximize synthetic score within 2 actions",
+        "validation_level": "synthetic",
+        "recommended_action_ids": [
+          "unexpected-action-0",
+          "unexpected-action-1"
+        ],
+        "search": {
+          "method": "exhaustive",
+          "candidate_scope": "synthetic fixed shop: buy ember/seed, enhance ember, synthesize crown; stopping allowed",
+          "max_depth": 2,
+          "evaluated_sequences": 7,
+          "approximate": false
+        },
+        "uncertainties": [
+          "No real game rules. No probabilities or damage estimates."
+        ],
+        "provenance": [
+          {
+            "snapshot_id": "synthetic-fixture-1",
+            "locator": "docs/examples/replanning.md",
+            "verification_status": "synthetic"
+          }
+        ]
+      },
+      {
+        "plan_id": "missed-plan",
+        "start_state_id": "initial/acquire-inert",
+        "goal": "maximize synthetic score within 2 actions",
+        "validation_level": "synthetic",
+        "recommended_action_ids": [
+          "missed-action-0",
+          "missed-action-1"
+        ],
+        "search": {
+          "method": "exhaustive",
+          "candidate_scope": "synthetic fixed shop: buy ember/seed, enhance ember, synthesize crown; stopping allowed",
+          "max_depth": 2,
+          "evaluated_sequences": 6,
+          "approximate": false
+        },
+        "uncertainties": [
+          "No real game rules. No probabilities or damage estimates."
+        ],
+        "provenance": [
+          {
+            "snapshot_id": "synthetic-fixture-1",
+            "locator": "docs/examples/replanning.md",
+            "verification_status": "synthetic"
+          }
+        ]
+      }
+    ]
+  }
+}

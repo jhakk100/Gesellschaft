@@ -1,0 +1,38 @@
+# Personal collection, saved decks/runs, backups, session tokens and server logs
+/data/user/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local inputs, workbook extracts and investigation scratch files
+*.xlsm
+*.xlsx
+/docs/handoff.txt
+/docs/evidence/
+/planner_inspection/
+/planner_inspect_helpers/
+/data/discovery/
+/data/last-update.json
+
+# Keep the verified catalog baseline; retain other releases locally
+/data/db/*
+!/data/db/active.json
+!/data/db/catalog-0a459f6442ea499e.json
+!/data/db/catalog-0a459f6442ea499e.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+
+# Generated/runtime files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.tmp

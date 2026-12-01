@@ -1,0 +1,19 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+Disallow: /*/profile/
+Disallow: /*/admin
+Disallow: /*/login
+Disallow: /*/tournament
+Disallow: /*/auction
+
+User-Agent: Yeti
+Allow: /
+Disallow: /api/
+Disallow: /*/profile/
+Disallow: /*/admin
+Disallow: /*/login
+Disallow: /*/tournament
+Disallow: /*/auction
+
+Sitemap: https://limbusdeck.com/sitemap.xml

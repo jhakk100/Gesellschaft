@@ -1,0 +1,33 @@
+{
+  "verified_at": "2026-11-30T08:00:36.995863+00:00",
+  "status": "passed",
+  "tests_run": 21,
+  "test_failures": 0,
+  "javascript_syntax": "passed",
+  "launcher_windows_powershell": "passed",
+  "browser_checks": [
+    "identity selection and deck save",
+    "deck retained after reload/server restart",
+    "EGO equip",
+    "run with pinned deck snapshot",
+    "gift acquire and upgrade save",
+    "upgrade-specific descriptions",
+    "localized skill descriptions",
+    "search filter",
+    "user/theory collections and hypothesis persistence",
+    "current target extraction exactly Yi Sang/Gregor with KST period"
+  ],
+  "browser_console_errors": 0,
+  "responsive_checks": {
+    "default_narrow": "visually_checked",
+    "desktop_1280": "visually_checked",
+    "small_viewport": "DOM layout checked; screenshot unavailable in browser capture"
+  },
+  "runtime_url": "http://127.0.0.1:8765/",
+  "user_records": "User-created records retained; generated UI test records archived separately and removed from active workspace.",
+  "limitations": [
+    "AI/RAG/route simulation not connected",
+    "Full legal deck validation and actual performance unverified",
+    "New banner definitions require notice review; time filtering is automatic"
+  ]
+}

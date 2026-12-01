@@ -1,0 +1,206 @@
+{
+  "dataList": [
+    {
+      "category": "sin",
+      "tags": [
+        "wrathResistance",
+        "lustResistance",
+        "slothResistance",
+        "gluttonyResistance",
+        "gloomResistance",
+        "envyResistance",
+        "prideResistance"
+      ]
+    },
+    {
+      "category": "atkType",
+      "tags": [
+        "attackResistance",
+        "fixedDamage",
+        "slashResistance",
+        "slashSkill",
+        "slashPowerUp",
+        "penetrateResistance",
+        "penetrateSkill",
+        "penetratePowerUp",
+        "hitResistance",
+        "hitSkill",
+        "hitPowerUp",
+        "ammoGain",
+        "activateCombustion",
+        "inflictCombustionPotency",
+        "combustionCount",
+        "loseCombustionCount",
+        "inflictCombustionCount",
+        "activateLaceration",
+        "lacerationPotency",
+        "loseLacerationPotency",
+        "inflictLacerationPotency",
+        "lacerationCount",
+        "loseLacerationCount",
+        "inflictLacerationCount",
+        "inflictVibrationPotency",
+        "vibrationCount",
+        "loseVibrationCount",
+        "inflictVibrationCount",
+        "vibrationHemorrhage",
+        "vibrationEverlasting",
+        "vibrationDistribution",
+        "vibrationDecay",
+        "vibrationChain",
+        "vibrationScorch",
+        "vibrationSuperposition",
+        "loseBurstPotency",
+        "inflictBurstPotency",
+        "inflictBurstCount",
+        "sinkingPotency",
+        "inflictSinkingPotency",
+        "sinkingCount",
+        "inflictSinkingCount",
+        "loseBreathPotency",
+        "inflictBreathPotency",
+        "inflictBreathCount",
+        "inflictChargeBarrier",
+        "chargePotency",
+        "inflictChargePotency",
+        "loseChargeCount",
+        "inflictChargeCount",
+        "useChargeCount"
+      ]
+    },
+    {
+      "category": "damage",
+      "tags": [
+        "dealDamageUp",
+        "dealDamageDown",
+        "takeDamageDown",
+        "takeDamageUp",
+        "inflictDamageUp",
+        "inflictSlashDamageUp",
+        "inflictPenetrateDamageUp",
+        "inflictHitDamageUp",
+        "dealCriticalDamageUp",
+        "inflictCriticalDamageUp"
+      ]
+    },
+    {
+      "category": "power",
+      "tags": [
+        "inflictAttackPowerUp",
+        "coinPowerDown",
+        "coinPowerUp",
+        "plusCoinPowerUp",
+        "basePowerUp",
+        "clashPowerDown",
+        "clashPowerUp",
+        "inflictPowerUp",
+        "inflictPowerDown",
+        "powerUp",
+        "finalPowerDown",
+        "finalPowerUp"
+      ]
+    },
+    {
+      "category": "buff",
+      "tags": [
+        "offenseLevelUp",
+        "defenseLevelUp",
+        "maxSpeedUp",
+        "minSpeedUp",
+        "healSp",
+        "healHp",
+        "healHpUp",
+        "inflictHaste",
+        "recoverStagger",
+        "removeNegativeEffect",
+        "inflictProtection",
+        "inflictShield",
+        "maxHpUp",
+        "bless"
+      ]
+    },
+    {
+      "category": "debuff",
+      "tags": [
+        "offenseLevelDown",
+        "defenseLevelDown",
+        "loseSpeed",
+        "inflictBind",
+        "maxSpeedDown",
+        "minSpeedDown",
+        "maxHpDown",
+        "inflictFragile",
+        "inflictParalyze",
+        "stagger",
+        "curse"
+      ]
+    },
+    {
+      "category": "association",
+      "tags": [
+        "indexFinger",
+        "sameFaction",
+        "pinkyFinger",
+        "ringFinger",
+        "thumb",
+        "middleFinger"
+      ]
+    },
+    {
+      "category": "timing",
+      "tags": [
+        "substitute",
+        "allyKilled",
+        "regularEncounters",
+        "focusedEncounters",
+        "enemyKilled",
+        "enemyDefeated",
+        "onHit",
+        "combatStart",
+        "critical",
+        "turnStart",
+        "turnEnd",
+        "takeHit",
+        "winClash"
+      ]
+    },
+    {
+      "category": "formation",
+      "tags": [
+        "teamNumber1",
+        "teamNumber2",
+        "teamNumber3",
+        "teamNumber4",
+        "teamNumber5",
+        "teamNumber6",
+        "teamNumber7",
+        "teamNumber8",
+        "4Faction"
+      ]
+    },
+    {
+      "category": "etc",
+      "tags": [
+        "egoResource",
+        "egoSkill",
+        "egoPassive",
+        "EX",
+        "shop",
+        "refresh",
+        "liquor",
+        "skill1",
+        "skill2",
+        "skill3",
+        "additionalSkill",
+        "fusion",
+        "coffee",
+        "cost",
+        "gainCost",
+        "themePackExclusive",
+        "keywordTrigger",
+        "deployLevelUp",
+        "hidden"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "verified_at": "2026-11-30T07:27:03.592262+00:00",
+  "tests_run": 10,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "online_update_status": "success",
+  "scope": "Real collected catalog, read-only query, policy gating, provenance and failure retention; not gameplay accuracy."
+}

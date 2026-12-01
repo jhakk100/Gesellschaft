@@ -1,0 +1,66 @@
+{
+  "list": [
+    {
+      "id": 1511,
+      "specificEgoGiftPool": [
+        9250
+      ]
+    },
+    {
+      "id": 1512,
+      "specificEgoGiftPool": [
+        9251
+      ]
+    },
+    {
+      "id": 1513,
+      "specificEgoGiftPool": [
+        9252
+      ]
+    },
+    {
+      "id": 1514,
+      "specificEgoGiftPool": [
+        9253,
+        9205
+      ]
+    },
+    {
+      "id": 1515,
+      "specificEgoGiftPool": [
+        9254
+      ]
+    },
+    {
+      "id": 1516,
+      "specificEgoGiftPool": [
+        9255
+      ]
+    },
+    {
+      "id": 1517,
+      "specificEgoGiftPool": [
+        9829
+      ]
+    },
+    {
+      "id": 1518,
+      "specificEgoGiftPool": [
+        9827,
+        9205
+      ]
+    },
+    {
+      "id": 1519,
+      "specificEgoGiftPool": [
+        9828
+      ]
+    },
+    {
+      "id": 1520,
+      "specificEgoGiftPool": [
+        9830
+      ]
+    }
+  ]
+}

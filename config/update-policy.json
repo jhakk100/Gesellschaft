@@ -1,0 +1,125 @@
+{
+  "policy_version": 1,
+  "scheduling": "manual_command_only; application scheduler not implemented",
+  "sources": {
+    "yeonsim": {
+      "fetch": "automatic",
+      "normalize_catalog": true,
+      "apply_editorial_overrides": false,
+      "semantic_review": "human_required",
+      "rights": "PolyForm Noncommercial for authored curation; game-derived content excluded from that license"
+    },
+    "localization-kr": {
+      "fetch": "automatic",
+      "normalize_catalog": true,
+      "semantic_review": "human_required",
+      "rights": "No repository license detected; game text rights unresolved"
+    },
+    "monthofjune": {
+      "fetch": "automatic",
+      "normalize_catalog": false,
+      "role": "historical_comparison_only",
+      "rights": "No repository license detected"
+    },
+    "pggb": {
+      "fetch": "automatic",
+      "normalize_catalog": false,
+      "role": "historical_comparison_only",
+      "rights": "No repository license detected"
+    },
+    "steam": {
+      "fetch": "automatic",
+      "normalize_catalog": false,
+      "rule_fact_extraction": "human_required_for_images_and_semantics",
+      "rule_changes": "never_auto_apply"
+    },
+    "wiki": {
+      "fetch": "availability_probe_only",
+      "normalize_catalog": false,
+      "rule_fact_extraction": "manual_reference",
+      "ai_training": false,
+      "rights": "robots: search=yes, ai-train=no, use=reference; no blanket AI reuse permission inferred"
+    },
+    "limbusdeck": {
+      "fetch": "html_availability_probe_only",
+      "normalize_catalog": false,
+      "api_scraping": false,
+      "rights": "robots allows public pages but disallows /api/; reuse conditions unresolved"
+    },
+    "yeonsim-web": {
+      "fetch": "html_availability_probe_only",
+      "normalize_catalog": false,
+      "role": "display_cross_check"
+    }
+  },
+  "modules": [
+    {
+      "area": "upstream_revision_and_hash_detection",
+      "state": "implemented_automatic"
+    },
+    {
+      "area": "raw_snapshot_download_and_retention",
+      "state": "implemented_automatic"
+    },
+    {
+      "area": "known_json_shape_normalization",
+      "state": "implemented_automatic"
+    },
+    {
+      "area": "catalog_add_change_missing_detection",
+      "state": "implemented_automatic"
+    },
+    {
+      "area": "missing_core_entities",
+      "state": "blocks_activation_requires_review"
+    },
+    {
+      "area": "sqlite_integrity_and_atomic_release_pointer",
+      "state": "implemented_automatic"
+    },
+    {
+      "area": "new_schema_and_new_effect_semantics",
+      "state": "human_required"
+    },
+    {
+      "area": "official_image_notice_to_executable_rule",
+      "state": "human_required"
+    },
+    {
+      "area": "source_conflicts_and_editorial_patches",
+      "state": "human_required"
+    },
+    {
+      "area": "unpublished_probabilities",
+      "state": "cannot_determine_without_evidence"
+    },
+    {
+      "area": "current_obtainability_and_event_exceptions",
+      "state": "partly_structured_but_semantic_review_required"
+    },
+    {
+      "area": "active_run_ruleset_migration",
+      "state": "explicit_user_choice_in_future_app"
+    },
+    {
+      "area": "rag_rebuild_and_db_rag_atomic_release",
+      "state": "not_implemented"
+    },
+    {
+      "area": "qlora_retraining",
+      "state": "separate_training_workflow_not_auto"
+    },
+    {
+      "area": "application_background_scheduler_and_update_ui",
+      "state": "not_implemented"
+    },
+    {
+      "area": "new_identity_banner_active_window_filter",
+      "state": "implemented_automatic"
+    },
+    {
+      "area": "new_identity_banner_definition_from_notice",
+      "state": "human_required"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "verified_at": "2026-11-30T08:00:37.505967+00:00",
+  "status": "passed",
+  "checks": {
+    "json_schema_draft_2020_12": true,
+    "fixture_schema_valid": true,
+    "reference_chains_and_resource_deltas": true,
+    "unknown_probability_preserved": true,
+    "original_workbook_hash_unchanged": true,
+    "extracted_part_hashes": 20,
+    "table_csv_hashes": 15,
+    "local_markdown_links": 61
+  },
+  "scope": "Documentation, local evidence and synthetic example only; no live game/model validation."
+}

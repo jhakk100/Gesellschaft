@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope": "newly_added_identity_target_extractions_only",
+  "reviewed_at": "2026-11-30",
+  "update_mode": "notice_review_required; active_window_filtered_automatically",
+  "banners": [
+    {
+      "id": "2026-11-26-haute-couture-yisang-gregor",
+      "title": "오트쿠튀르 이상 · 그레고르 특정 인격 추출",
+      "starts_at": "2026-11-26T12:00:00+09:00",
+      "ends_at": "2026-12-10T10:00:00+09:00",
+      "identity_ids": ["identity:10117", "identity:11217"],
+      "source_url": "https://store.steampowered.com/news/app/1973530/view/667256672057558019",
+      "source_snapshot_path": "1849827110440939/page-02.png",
+      "verification_status": "official_notice_image_read"
+    }
+  ]
+}

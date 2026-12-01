@@ -1,0 +1,9590 @@
+[
+  {
+    "id": 10101,
+    "sinnerId": 1,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "LCB Sinner",
+    "titleKo": "LCB 수감자",
+    "star": 1,
+    "keywords": [
+      "sinking"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCB"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      8
+    ],
+    "hp": 72,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10102,
+    "sinnerId": 1,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "Seven Assoc. South Section 6",
+    "titleKo": "남부 세븐 협회 6과",
+    "star": 2,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "SEVEN"
+    ],
+    "atkTypes": {
+      "pierce": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      5,
+      8
+    ],
+    "hp": 82,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10103,
+    "sinnerId": 1,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "Blade Lineage Salsu",
+    "titleKo": "검계 살수",
+    "star": 3,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLADE_LINEAGE"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10104,
+    "sinnerId": 1,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "Effloresced E.G.O::Spicebush",
+    "titleKo": "개화 E.G.O:: 동백",
+    "star": 3,
+    "keywords": [
+      "tremor",
+      "sinking"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ],
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "ATL"
+    ],
+    "atkTypes": {
+      "pierce": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 2,
+    "updatedDate": 20230615
+  },
+  {
+    "id": 10105,
+    "sinnerId": 1,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "Molar Office Fixer",
+    "titleKo": "어금니 사무소 해결사",
+    "star": 2,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "MOLAR"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "sloth": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 73,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 2,
+    "updatedDate": 20230920
+  },
+  {
+    "id": 10106,
+    "sinnerId": 1,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "W Corp. L3 Cleanup Agent",
+    "titleKo": "W사 3등급 정리 요원",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "charge"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "W_CORP"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "pierce": 2
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 79,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 0,
+    "updatedDate": 20231109
+  },
+  {
+    "id": 10107,
+    "sinnerId": 1,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "The Pequod First Mate",
+    "titleKo": "피쿼드호 일등 항해사",
+    "star": 2,
+    "keywords": [
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "PEQUOD_CREW"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 69,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 3,
+    "updatedDate": 20231207
+  },
+  {
+    "id": 10108,
+    "sinnerId": 1,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "Dieci Assoc. South Section 4",
+    "titleKo": "남부 디에치 협회 4과",
+    "star": 2,
+    "keywords": [
+      "sinking"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "DIECI"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "lust": 1,
+      "sloth": 1,
+      "gluttony": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 82,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 0,
+    "updatedDate": 20240125
+  },
+  {
+    "id": 10109,
+    "sinnerId": 1,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "The Ring Pointillist Student",
+    "titleKo": "약지 점묘파 스튜던트",
+    "star": 3,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "RING_FINGER_POINTILLISM",
+      "RING_FINGER"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "sloth": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 70,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20240516
+  },
+  {
+    "id": 10110,
+    "sinnerId": 1,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "Lobotomy E.G.O:: Solemn Lament",
+    "titleKo": "로보토미 E.G.O:: 엄숙한 애도",
+    "star": 3,
+    "keywords": [
+      "sinking"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "egoKeywords": {
+      "20109": [
+        "tremor"
+      ]
+    },
+    "associations": [
+      "L_CORP"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      8
+    ],
+    "hp": 66,
+    "stagger": [
+      60,
+      30,
+      15
+    ],
+    "season": 9104,
+    "updatedDate": 20240905
+  },
+  {
+    "id": 10111,
+    "sinnerId": 1,
+    "slotId": 11,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "LCE E.G.O:: Lantern",
+    "titleKo": "LCE E.G.O:: 초롱",
+    "star": 2,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCE"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 73,
+    "stagger": [
+      50
+    ],
+    "season": 5,
+    "updatedDate": 20250123
+  },
+  {
+    "id": 10112,
+    "sinnerId": 1,
+    "slotId": 12,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "Liu Assoc. South Section 3",
+    "titleKo": "남부 리우 협회 3과",
+    "star": 3,
+    "keywords": [
+      "burn"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIU"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 66,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20250220
+  },
+  {
+    "id": 10113,
+    "sinnerId": 1,
+    "slotId": 13,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "N Corp. E.G.O:: Fell Bullet",
+    "titleKo": "N사 E.G.O:: 흉탄",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "N_CORP"
+    ],
+    "atkTypes": {
+      "pierce": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      30,
+      15
+    ],
+    "season": 6,
+    "updatedDate": 20250703
+  },
+  {
+    "id": 10114,
+    "sinnerId": 1,
+    "slotId": 14,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "Heishou Pack - Wu Branch Adept",
+    "titleKo": "흑수 - 오 필두",
+    "star": 3,
+    "keywords": [
+      "tremor",
+      "rupture"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ],
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "FAMILY_GA",
+      "BLACK_BEAST_HORSE",
+      "H_CORP"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 6,
+    "updatedDate": 20250828
+  },
+  {
+    "id": 10115,
+    "sinnerId": 1,
+    "slotId": 15,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "The House of Spiders: The Index Nursefather",
+    "titleKo": "거미집 검지 아비",
+    "star": 3,
+    "keywords": [
+      "sinking",
+      "poise"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "INDEX_FINGER",
+      "SPIDER_HOUSE"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "pierce": 1,
+      "blunt": 1
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [
+      "wrath"
+    ],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      8
+    ],
+    "hp": 66,
+    "stagger": [
+      65
+    ],
+    "season": 7,
+    "updatedDate": 20260219
+  },
+  {
+    "id": 10116,
+    "sinnerId": 1,
+    "slotId": 16,
+    "teamCodeEligible": true,
+    "name": "Yi Sang",
+    "nameKo": "이상",
+    "title": "LCE E.G.O:: Dimension Shredder",
+    "titleKo": "LCE E.G.O:: 차원찢개",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "charge"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCE"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 60,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 7,
+    "updatedDate": 20260805
+  },
+  {
+    "id": 10201,
+    "sinnerId": 2,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "LCB Sinner",
+    "titleKo": "LCB 수감자",
+    "star": 1,
+    "keywords": [],
+    "keywordSkills": {},
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCB"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      2,
+      4
+    ],
+    "hp": 84,
+    "stagger": [
+      60,
+      30,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10202,
+    "sinnerId": 2,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "W Corp. L2 Cleanup Agent",
+    "titleKo": "W사 2등급 정리 요원",
+    "star": 2,
+    "keywords": [
+      "charge"
+    ],
+    "keywordSkills": {
+      "charge": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "W_CORP"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      2,
+      4
+    ],
+    "hp": 88,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10203,
+    "sinnerId": 2,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "Lobotomy Corp. Remnant",
+    "titleKo": "살아남은 로보토미 직원",
+    "star": 2,
+    "keywords": [
+      "rupture",
+      "poise"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        3
+      ],
+      "poise": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "L_CORP"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 69,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10204,
+    "sinnerId": 2,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "The One Who Grips",
+    "titleKo": "쥐는 자",
+    "star": 3,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "N_CORP",
+      "N_CORP_FNATIC"
+    ],
+    "atkTypes": {
+      "pierce": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "lust": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 1,
+    "updatedDate": 20230323
+  },
+  {
+    "id": 10205,
+    "sinnerId": 2,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "Zwei Assoc. South Section 4",
+    "titleKo": "남부 츠바이 협회 4과",
+    "star": 2,
+    "keywords": [],
+    "keywordSkills": {},
+    "associations": [
+      "ZWEI"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 82,
+    "stagger": [
+      55,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230810
+  },
+  {
+    "id": 10206,
+    "sinnerId": 2,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "Seven Assoc. South Section 4",
+    "titleKo": "남부 세븐 협회 4과",
+    "star": 3,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "SEVEN"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 76,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230907
+  },
+  {
+    "id": 10207,
+    "sinnerId": 2,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "Lobotomy E.G.O::Regret",
+    "titleKo": "로보토미 E.G.O:: 후회",
+    "star": 3,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "L_CORP"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 82,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 9101,
+    "updatedDate": 20231026
+  },
+  {
+    "id": 10208,
+    "sinnerId": 2,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "Blade Lineage Salsu",
+    "titleKo": "검계 살수",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLADE_LINEAGE"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      8
+    ],
+    "hp": 76,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 3,
+    "updatedDate": 20240222
+  },
+  {
+    "id": 10209,
+    "sinnerId": 2,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "Wuthering Heights Butler",
+    "titleKo": "워더링하이츠 버틀러",
+    "star": 2,
+    "keywords": [
+      "sinking"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "WUTHERING_HEIGHTS"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 76,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 4,
+    "updatedDate": 20240404
+  },
+  {
+    "id": 10210,
+    "sinnerId": 2,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "MultiCrack Office Rep",
+    "titleKo": "멀티크랙 사무소 대표",
+    "star": 3,
+    "keywords": [
+      "charge"
+    ],
+    "keywordSkills": {
+      "charge": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "MULTI_CRACK"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 4,
+    "updatedDate": 20240808
+  },
+  {
+    "id": 10211,
+    "sinnerId": 2,
+    "slotId": 11,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "LCE E.G.O:: Ardor Blossom Star",
+    "titleKo": "LCE E.G.O:: 홍염살",
+    "star": 3,
+    "keywords": [
+      "burn"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCE"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      50,
+      20
+    ],
+    "season": 5,
+    "updatedDate": 20250123
+  },
+  {
+    "id": 10213,
+    "sinnerId": 2,
+    "slotId": 13,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "Shi Assoc. East Section 3",
+    "titleKo": "동부 시 협회 3과",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "SHI"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 60,
+    "stagger": [
+      70,
+      50,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20251009
+  },
+  {
+    "id": 10215,
+    "sinnerId": 2,
+    "slotId": 15,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "The House of Spiders: The Ring Apprentice",
+    "titleKo": "거미집 약지 제자",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "charge"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "RING_FINGER_PHYSICAL",
+      "RING_FINGER",
+      "SPIDER_HOUSE"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 92,
+    "stagger": [
+      50,
+      30
+    ],
+    "season": 7,
+    "updatedDate": 20260402
+  },
+  {
+    "id": 10216,
+    "sinnerId": 2,
+    "slotId": 16,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "Dawn Office Fixer",
+    "titleKo": "새벽 사무소 해결사",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "tremor"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "DAWN"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "pride": 1
+    },
+    "altSins": [
+      "gluttony"
+    ],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      55,
+      25
+    ],
+    "season": 9109,
+    "updatedDate": 20260709
+  },
+  {
+    "id": 11101,
+    "sinnerId": 11,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "LCB Sinner",
+    "titleKo": "LCB 수감자",
+    "star": 1,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCB"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "pierce": 2
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 60,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 11102,
+    "sinnerId": 11,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "Blade Lineage Salsu",
+    "titleKo": "검계 살수",
+    "star": 2,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "BLADE_LINEAGE"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      2,
+      5
+    ],
+    "hp": 82,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 11103,
+    "sinnerId": 11,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "G Corp. Head Manager",
+    "titleKo": "G사 부장",
+    "star": 2,
+    "keywords": [
+      "sinking"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        3
+      ]
+    },
+    "associations": [
+      "G_CORP"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      8
+    ],
+    "hp": 76,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 11104,
+    "sinnerId": 11,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "Seven Assoc. South Section 6 Director",
+    "titleKo": "남부 세븐 협회 6과 부장",
+    "star": 3,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "SEVEN"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "lust": 1,
+      "sloth": 1,
+      "gluttony": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      5,
+      8
+    ],
+    "hp": 86,
+    "stagger": [
+      60
+    ],
+    "season": 0,
+    "updatedDate": 20230406
+  },
+  {
+    "id": 11105,
+    "sinnerId": 11,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "Molar Office Fixer",
+    "titleKo": "어금니 사무소 해결사",
+    "star": 3,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "MOLAR"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "sloth": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 68,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 2,
+    "updatedDate": 20231004
+  },
+  {
+    "id": 11106,
+    "sinnerId": 11,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "Cinq Assoc. South Section 4",
+    "titleKo": "남부 섕크 협회 4과",
+    "star": 2,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "CINQ"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 82,
+    "stagger": [
+      50
+    ],
+    "season": 0,
+    "updatedDate": 20231221
+  },
+  {
+    "id": 11107,
+    "sinnerId": 11,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "Lobotomy E.G.O::Magic Bullet",
+    "titleKo": "로보토미 E.G.O:: 마탄",
+    "star": 3,
+    "keywords": [
+      "burn"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "L_CORP"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "wrath": 1,
+      "pride": 2
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 9102,
+    "updatedDate": 20240111
+  },
+  {
+    "id": 11108,
+    "sinnerId": 11,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "Wuthering Heights Chief Butler",
+    "titleKo": "워더링하이츠 치프 버틀러",
+    "star": 3,
+    "keywords": [
+      "sinking"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "WUTHERING_HEIGHTS"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 4,
+    "updatedDate": 20240328
+  },
+  {
+    "id": 11109,
+    "sinnerId": 11,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "The Ring Pointillist Student",
+    "titleKo": "약지 점묘파 스튜던트",
+    "star": 2,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "RING_FINGER_POINTILLISM",
+      "RING_FINGER"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "gluttony": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 69,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20240516
+  },
+  {
+    "id": 11110,
+    "sinnerId": 11,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "W Corp. L3 Cleanup Captain",
+    "titleKo": "W사 3등급 정리 요원 팀장",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "charge"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        3
+      ],
+      "charge": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "W_CORP"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "gloom": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 70,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20240725
+  },
+  {
+    "id": 11111,
+    "sinnerId": 11,
+    "slotId": 11,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "The Barber of La Manchaland",
+    "titleKo": "라만차랜드 이발사",
+    "star": 3,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LA_MANCHA_LAND"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "gluttony": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 73,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 5,
+    "updatedDate": 20241017
+  },
+  {
+    "id": 11112,
+    "sinnerId": 11,
+    "slotId": 12,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "Heishou Pack - Mao Branch",
+    "titleKo": "흑수 - 묘",
+    "star": 3,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLACK_BEAST_RABBIT",
+      "H_CORP"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 69,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 5,
+    "updatedDate": 20250320
+  },
+  {
+    "id": 11113,
+    "sinnerId": 11,
+    "slotId": 13,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "T Corp. Class 3 VDCU Staff",
+    "titleKo": "T사 3등급 강력징수직 직원",
+    "star": 3,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "T_CORP"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "sloth": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 73,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 6,
+    "updatedDate": 20250731
+  },
+  {
+    "id": 11115,
+    "sinnerId": 11,
+    "slotId": 15,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "The House of Spiders: The Middle Nursefather",
+    "titleKo": "거미집 중지 아비",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "bleed"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "SPIDER_HOUSE",
+      "MIDDLE_FINGER"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "envy": 2
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 91,
+    "stagger": [
+      75
+    ],
+    "season": 7,
+    "updatedDate": 20260528
+  },
+  {
+    "id": 11201,
+    "sinnerId": 12,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "LCB Sinner",
+    "titleKo": "LCB 수감자",
+    "star": 1,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCB"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "pierce": 2
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 72,
+    "stagger": [
+      70,
+      30
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 11202,
+    "sinnerId": 12,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "Liu Assoc. South Section 6",
+    "titleKo": "남부 리우 협회 6과",
+    "star": 2,
+    "keywords": [
+      "burn"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIU"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "sloth": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 63,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 11203,
+    "sinnerId": 12,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "G Corp. Manager Corporal",
+    "titleKo": "G사 일등대리",
+    "star": 3,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        2
+      ]
+    },
+    "associations": [
+      "G_CORP"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "lust": 1,
+      "sloth": 1,
+      "gluttony": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 11204,
+    "sinnerId": 12,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "R.B. Sous-chef",
+    "titleKo": "료. 고. 파. 조수",
+    "star": 2,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BACKSTREET_COOK"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 76,
+    "stagger": [
+      70,
+      30
+    ],
+    "season": 1,
+    "updatedDate": 20230420
+  },
+  {
+    "id": 11205,
+    "sinnerId": 12,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "Rosespanner Workshop Fixer",
+    "titleKo": "장미스패너 공방 해결사",
+    "star": 2,
+    "keywords": [
+      "tremor",
+      "rupture",
+      "charge"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        2
+      ],
+      "rupture": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "TROUBLE_SHOOTER"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 69,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 2,
+    "updatedDate": 20230608
+  },
+  {
+    "id": 11206,
+    "sinnerId": 12,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "Zwei Assoc. South Section 4",
+    "titleKo": "남부 츠바이 협회 4과",
+    "star": 3,
+    "keywords": [],
+    "keywordSkills": {},
+    "associations": [
+      "ZWEI"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      8
+    ],
+    "hp": 90,
+    "stagger": [
+      50
+    ],
+    "season": 0,
+    "updatedDate": 20230810
+  },
+  {
+    "id": 11207,
+    "sinnerId": 12,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "Twinhook Pirates First Mate",
+    "titleKo": "쌍갈고리 해적단 부선장",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "DUAL_HOOK_PIRATE"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 3,
+    "updatedDate": 20231116
+  },
+  {
+    "id": 11208,
+    "sinnerId": 12,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "Kurokumo Clan Captain",
+    "titleKo": "흑운회 부조장",
+    "star": 2,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLACK_CLOUD"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "lust": 1,
+      "sloth": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 76,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 3,
+    "updatedDate": 20240222
+  },
+  {
+    "id": 11209,
+    "sinnerId": 12,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "Edgar Family Heir",
+    "titleKo": "에드가 가문 승계자",
+    "star": 3,
+    "keywords": [
+      "sinking"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LINTON"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      8
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 4,
+    "updatedDate": 20240404
+  },
+  {
+    "id": 11210,
+    "sinnerId": 12,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "The Priest of La Manchaland",
+    "titleKo": "라만차랜드 신부",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "rupture"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LA_MANCHA_LAND"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 108,
+    "stagger": [
+      80
+    ],
+    "season": 5,
+    "updatedDate": 20241031
+  },
+  {
+    "id": 11211,
+    "sinnerId": 12,
+    "slotId": 11,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "Firefist Office Survivor",
+    "titleKo": "불주먹 사무소 생존자",
+    "star": 3,
+    "keywords": [
+      "burn"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "FIREPUNCH_OFFICE"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 2,
+      "lust": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 82,
+    "stagger": [
+      70,
+      0
+    ],
+    "season": 5,
+    "updatedDate": 20250306
+  },
+  {
+    "id": 11213,
+    "sinnerId": 12,
+    "slotId": 13,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "Night Awls Capitano",
+    "titleKo": "밤의 송곳 카피타노",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "tremor"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "NIGHTSTILETTO"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "sloth": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 69,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 9107,
+    "updatedDate": 20251106
+  },
+  {
+    "id": 11214,
+    "sinnerId": 12,
+    "slotId": 14,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "Lobotomy E.G.O::Lamp",
+    "titleKo": "로보토미 E.G.O:: 램프",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "sinking"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCE"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      1,
+      4
+    ],
+    "hp": 86,
+    "stagger": [
+      40
+    ],
+    "season": 7,
+    "updatedDate": 20260205
+  },
+  {
+    "id": 11215,
+    "sinnerId": 12,
+    "slotId": 15,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "LCE E.G.O:: AEDD",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "charge"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCE"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      5,
+      7
+    ],
+    "hp": 86,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 7,
+    "updatedDate": 20260319
+  },
+  {
+    "id": 11216,
+    "sinnerId": 12,
+    "slotId": 16,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "Dawn Office Rep",
+    "titleKo": "새벽 사무소 대표",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "tremor"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "DAWN"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 85,
+    "stagger": [
+      55
+    ],
+    "season": 9109,
+    "updatedDate": 20260709
+  },
+  {
+    "id": 11212,
+    "sinnerId": 12,
+    "slotId": 12,
+    "teamCodeEligible": true,
+    "name": "Gregor",
+    "nameKo": "그레고르",
+    "title": "Heishou Pack - Si Branch",
+    "titleKo": "흑수 - 사",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "poise"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLACK_BEAST_SNAKE",
+      "H_CORP"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 69,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 6,
+    "updatedDate": 20250515
+  },
+  {
+    "id": 10912,
+    "sinnerId": 9,
+    "slotId": 12,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "Heishou Pack - Si Branch",
+    "titleKo": "흑수 - 사",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "poise"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLACK_BEAST_SNAKE",
+      "H_CORP"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 69,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 6,
+    "updatedDate": 20250515
+  },
+  {
+    "id": 10212,
+    "sinnerId": 2,
+    "slotId": 12,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "Heishou Pack - Mao Branch Adept",
+    "titleKo": "흑수 - 묘 필두",
+    "star": 3,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLACK_BEAST_RABBIT",
+      "H_CORP"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 76,
+    "stagger": [
+      50
+    ],
+    "season": 6,
+    "updatedDate": 20250522
+  },
+  {
+    "id": 10214,
+    "sinnerId": 2,
+    "slotId": 14,
+    "teamCodeEligible": true,
+    "name": "Faust",
+    "nameKo": "파우스트",
+    "title": "The Index Proselyte: 【Paper Slip】",
+    "titleKo": "검지 수행자: 【쪽지】",
+    "star": 3,
+    "keywords": [
+      "sinking",
+      "poise"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "INDEX_FINGER"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 57,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 7,
+    "updatedDate": 20251231
+  },
+  {
+    "id": 11114,
+    "sinnerId": 11,
+    "slotId": 14,
+    "teamCodeEligible": true,
+    "name": "Outis",
+    "nameKo": "오티스",
+    "title": "LCA Udjat Vanguard Team 3 Leader",
+    "titleKo": "LCA 우제트 선봉 3팀 팀장",
+    "star": 3,
+    "keywords": [
+      "tremor",
+      "sinking"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ],
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCA"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 73,
+    "stagger": [
+      50
+    ],
+    "season": 7,
+    "updatedDate": 20251231
+  },
+  {
+    "id": 10314,
+    "sinnerId": 3,
+    "slotId": 14,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "The Index Proxy -  Effloresced E.G.O:: Procuration",
+    "titleKo": "검지 대행자 - 개화 E.G.O:: 대행",
+    "star": 3,
+    "keywords": [
+      "sinking",
+      "poise"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "INDEX_FINGER",
+      "SPIDER_HOUSE"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 76,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 7,
+    "updatedDate": 20260108
+  },
+  {
+    "id": 10301,
+    "sinnerId": 3,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "LCB Sinner",
+    "titleKo": "LCB 수감자",
+    "star": 1,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCB"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10302,
+    "sinnerId": 3,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "W Corp. L3 Cleanup Agent",
+    "titleKo": "W사 3등급 정리 요원",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "charge"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        3
+      ],
+      "charge": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "W_CORP"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 73,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10303,
+    "sinnerId": 3,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "Shi Assoc. South Section 5 Director",
+    "titleKo": "남부 시 협회 5과 부장",
+    "star": 2,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "SHI"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 69,
+    "stagger": [
+      80,
+      60
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10304,
+    "sinnerId": 3,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "N Corp. Mittelhammer",
+    "titleKo": "N사 중간 망치",
+    "star": 2,
+    "keywords": [
+      "bleed",
+      "tremor"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "tremor": [
+        1,
+        3
+      ]
+    },
+    "associations": [
+      "N_CORP",
+      "N_CORP_FNATIC"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "gluttony": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      2,
+      5
+    ],
+    "hp": 82,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 1,
+    "updatedDate": 20230504
+  },
+  {
+    "id": 10305,
+    "sinnerId": 3,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "Cinq Assoc. South Section 5 Director",
+    "titleKo": "남부 섕크 협회 5과 부장",
+    "star": 3,
+    "keywords": [],
+    "keywordSkills": {},
+    "associations": [
+      "CINQ"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 72,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230720
+  },
+  {
+    "id": 10306,
+    "sinnerId": 3,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "The Middle Little Sister",
+    "titleKo": "중지 작은 아우",
+    "star": 3,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "MIDDLE_FINGER"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 86,
+    "stagger": [
+      50,
+      20
+    ],
+    "season": 3,
+    "updatedDate": 20231123
+  },
+  {
+    "id": 10307,
+    "sinnerId": 3,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "Lobotomy E.G.O::Lantern",
+    "titleKo": "로보토미 E.G.O:: 초롱",
+    "star": 2,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "L_CORP"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 82,
+    "stagger": [
+      50,
+      20
+    ],
+    "season": 9102,
+    "updatedDate": 20240111
+  },
+  {
+    "id": 10308,
+    "sinnerId": 3,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "Blade Lineage Salsu",
+    "titleKo": "검계 살수",
+    "star": 2,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLADE_LINEAGE"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "sloth": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      8
+    ],
+    "hp": 73,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 3,
+    "updatedDate": 20240222
+  },
+  {
+    "id": 10309,
+    "sinnerId": 3,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "T Corp. Class 3 Collection Staff",
+    "titleKo": "T사 3등급 징수직 직원",
+    "star": 3,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "T_CORP"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 95,
+    "stagger": [
+      50
+    ],
+    "season": 0,
+    "updatedDate": 20240627
+  },
+  {
+    "id": 10310,
+    "sinnerId": 3,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "The Manager of La Manchaland",
+    "titleKo": "라만차랜드 실장",
+    "star": 3,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LA_MANCHA_LAND"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "sloth": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 63,
+    "stagger": [
+      65,
+      40,
+      20
+    ],
+    "season": 5,
+    "updatedDate": 20241212
+  },
+  {
+    "id": 10311,
+    "sinnerId": 3,
+    "slotId": 11,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "Cinq Assoc. East Section 3",
+    "titleKo": "동부 섕크 협회 3과",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "poise"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "CINQ"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 82,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "updatedDate": 20250306
+  },
+  {
+    "id": 10312,
+    "sinnerId": 3,
+    "slotId": 12,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "Lobotomy E.G.O:: In the Name of Love and Hate",
+    "titleKo": "로보토미 E.G.O:: 사랑과 증오의 이름으로",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "sinking",
+      "charge"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        2,
+        3
+      ]
+    },
+    "altKeywords": [
+      "sinking"
+    ],
+    "associations": [
+      "L_CORP"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "envy": 2
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 69,
+    "stagger": [
+      70,
+      40,
+      15
+    ],
+    "season": 9106,
+    "updatedDate": 20250717
+  },
+  {
+    "id": 10313,
+    "sinnerId": 3,
+    "slotId": 13,
+    "teamCodeEligible": true,
+    "name": "Don Quixote",
+    "nameKo": "돈키호테",
+    "title": "Heishou Pack - Wei Branch",
+    "titleKo": "흑수 - 미",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "sinking"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ],
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLACK_BEAST_SHEEP",
+      "H_CORP"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 82,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 6,
+    "updatedDate": 20251120
+  },
+  {
+    "id": 10401,
+    "sinnerId": 4,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "LCB Sinner",
+    "titleKo": "LCB 수감자",
+    "star": 1,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCB"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10402,
+    "sinnerId": 4,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "Seven Assoc. South Section 6",
+    "titleKo": "남부 세븐 협회 6과",
+    "star": 2,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1
+      ]
+    },
+    "associations": [
+      "SEVEN"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 63,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10403,
+    "sinnerId": 4,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "Kurokumo Clan Wakashu",
+    "titleKo": "흑운회 와카슈",
+    "star": 3,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLACK_CLOUD"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 73,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10404,
+    "sinnerId": 4,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "R.B. Chef de Cuisine",
+    "titleKo": "료. 고. 파. 주방장",
+    "star": 3,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "BACKSTREET_COOK"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 70,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 1,
+    "updatedDate": 20230420
+  },
+  {
+    "id": 10405,
+    "sinnerId": 4,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "W Corp. L3 Cleanup Agent",
+    "titleKo": "W사 3등급 정리 요원",
+    "star": 3,
+    "keywords": [
+      "charge"
+    ],
+    "keywordSkills": {
+      "charge": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "W_CORP"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230824
+  },
+  {
+    "id": 10406,
+    "sinnerId": 4,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "LCCB Assistant Manager",
+    "titleKo": "LCCB 대리",
+    "star": 2,
+    "keywords": [
+      "tremor",
+      "rupture",
+      "poise"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        3
+      ],
+      "rupture": [
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCC"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 76,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 3,
+    "updatedDate": 20231116
+  },
+  {
+    "id": 10407,
+    "sinnerId": 4,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "Liu Assoc. South Section 4",
+    "titleKo": "남부 리우 협회 4과",
+    "star": 2,
+    "keywords": [
+      "burn"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIU"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "gluttony": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 76,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20240307
+  },
+  {
+    "id": 10408,
+    "sinnerId": 4,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "Edgar Family Chief Butler",
+    "titleKo": "에드가 가문 치프 버틀러",
+    "star": 3,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LINTON"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      8
+    ],
+    "hp": 70,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 4,
+    "updatedDate": 20240418
+  },
+  {
+    "id": 10409,
+    "sinnerId": 4,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "District 20 Yurodivy",
+    "titleKo": "20구 유로지비",
+    "star": 2,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "YURODIVY"
+    ],
+    "atkTypes": {
+      "pierce": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "lust": 1,
+      "sloth": 1,
+      "gluttony": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 71,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 4,
+    "updatedDate": 20240613
+  },
+  {
+    "id": 10410,
+    "sinnerId": 4,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "Lobotomy E.G.O:: Red Eyes & Penitence",
+    "titleKo": "로보토미 E.G.O:: 적안・참회",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "charge"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "L_CORP"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 69,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 9104,
+    "updatedDate": 20240905
+  },
+  {
+    "id": 10411,
+    "sinnerId": 4,
+    "slotId": 11,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "Heishou Pack - Mao Branch",
+    "titleKo": "흑수 - 묘",
+    "star": 3,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLACK_BEAST_RABBIT",
+      "H_CORP"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 69,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 5,
+    "updatedDate": 20250320
+  },
+  {
+    "id": 10412,
+    "sinnerId": 4,
+    "slotId": 12,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "N Corp. E.G.O:: Contempt, Awe",
+    "titleKo": "N사 E.G.O:: 경멸, 경외",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "tremor"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "N_CORP"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "envy": 1
+    },
+    "altSins": [
+      "pride"
+    ],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 69,
+    "stagger": [
+      50
+    ],
+    "season": 6,
+    "updatedDate": 20250911
+  },
+  {
+    "id": 10413,
+    "sinnerId": 4,
+    "slotId": 13,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "Drifting Blade of Hongyuan",
+    "titleKo": "홍원 방랑무사",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "poise"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "H_CORP"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 82,
+    "stagger": [
+      30
+    ],
+    "season": 6,
+    "updatedDate": 20251204
+  },
+  {
+    "id": 10414,
+    "sinnerId": 4,
+    "slotId": 14,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "Lobotomy E.G.O:: Faint Aroma & Solitude",
+    "titleKo": "로보토미 E.G.O:: 잔향・외로움",
+    "star": 3,
+    "keywords": [
+      "tremor",
+      "sinking"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ],
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "L_CORP"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 75,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 9108,
+    "updatedDate": 20260305
+  },
+  {
+    "id": 10415,
+    "sinnerId": 4,
+    "slotId": 15,
+    "teamCodeEligible": true,
+    "name": "Ryōshū",
+    "nameKo": "료슈",
+    "title": "Blade of the House of Spiders",
+    "titleKo": "거미집의 검",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LITTLE_FINGER",
+      "SPIDER_HOUSE"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      40
+    ],
+    "season": 7,
+    "updatedDate": 20260514
+  },
+  {
+    "id": 10501,
+    "sinnerId": 5,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "LCB Sinner",
+    "titleKo": "LCB 수감자",
+    "star": 1,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCB"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      2,
+      3
+    ],
+    "hp": 90,
+    "stagger": [
+      50,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10502,
+    "sinnerId": 5,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "Liu Assoc. South Section 6",
+    "titleKo": "남부 리우 협회 6과",
+    "star": 2,
+    "keywords": [
+      "burn"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIU"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "sloth": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      2,
+      5
+    ],
+    "hp": 82,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10503,
+    "sinnerId": 5,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "W Corp. L2 Cleanup Agent",
+    "titleKo": "W사 2등급 정리 요원",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "charge"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        2
+      ],
+      "charge": [
+        1
+      ]
+    },
+    "associations": [
+      "W_CORP"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "gloom": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      8
+    ],
+    "hp": 79,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10504,
+    "sinnerId": 5,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "N Corp. Großhammer",
+    "titleKo": "N사 큰 망치",
+    "star": 3,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "N_CORP",
+      "N_CORP_FNATIC"
+    ],
+    "atkTypes": {
+      "pierce": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      5
+    ],
+    "hp": 99,
+    "stagger": [
+      50
+    ],
+    "season": 1,
+    "updatedDate": 20230309
+  },
+  {
+    "id": 10505,
+    "sinnerId": 5,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "Rosespanner Workshop Fixer",
+    "titleKo": "장미스패너 공방 해결사",
+    "star": 2,
+    "keywords": [
+      "tremor",
+      "charge"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        3
+      ]
+    },
+    "associations": [
+      "TROUBLE_SHOOTER"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      8
+    ],
+    "hp": 76,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 2,
+    "updatedDate": 20230601
+  },
+  {
+    "id": 10506,
+    "sinnerId": 5,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "R Corp. 4th Pack Rhino",
+    "titleKo": "R사 제 4무리 코뿔소팀",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "charge"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "R_CORP"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      5
+    ],
+    "hp": 95,
+    "stagger": [
+      40
+    ],
+    "season": 0,
+    "updatedDate": 20230713
+  },
+  {
+    "id": 10507,
+    "sinnerId": 5,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "The Middle Little Brother",
+    "titleKo": "중지 작은 아우",
+    "star": 2,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "MIDDLE_FINGER"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 82,
+    "stagger": [
+      55,
+      20
+    ],
+    "season": 3,
+    "updatedDate": 20231123
+  },
+  {
+    "id": 10508,
+    "sinnerId": 5,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "Blade Lineage Mentor",
+    "titleKo": "검계 우두머리",
+    "star": 3,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLADE_LINEAGE"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "pride": 2
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 82,
+    "stagger": [
+      80,
+      20
+    ],
+    "season": 3,
+    "updatedDate": 20240222
+  },
+  {
+    "id": 10509,
+    "sinnerId": 5,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "Dead Rabbits Boss",
+    "titleKo": "데드레빗츠 보스",
+    "star": 2,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "DEAD_RABBITS"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "gluttony": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 76,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 4,
+    "updatedDate": 20240328
+  },
+  {
+    "id": 10510,
+    "sinnerId": 5,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "Dieci Assoc. South Section 4 Director",
+    "titleKo": "남부 디에치 협회 4과 부장",
+    "star": 3,
+    "keywords": [
+      "sinking"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "DIECI"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 82,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 0,
+    "updatedDate": 20240711
+  },
+  {
+    "id": 10511,
+    "sinnerId": 5,
+    "slotId": 11,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "Cinq Assoc. West Section 3",
+    "titleKo": "서부 섕크 협회 3과",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "poise"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "CINQ"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 69,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 5,
+    "updatedDate": 20241010
+  },
+  {
+    "id": 10512,
+    "sinnerId": 5,
+    "slotId": 12,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "The Thumb East Capo IIII",
+    "titleKo": "동부 엄지 카포IIII",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "tremor"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "THUMB_FINGER"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "sloth": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 82,
+    "stagger": [
+      65
+    ],
+    "season": 6,
+    "updatedDate": 20250619
+  },
+  {
+    "id": 10513,
+    "sinnerId": 5,
+    "slotId": 13,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "The Prince of La Manchaland",
+    "titleKo": "라만차랜드 왕자",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "rupture"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LA_MANCHA_LAND"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 88,
+    "stagger": [
+      65
+    ],
+    "season": 6,
+    "updatedDate": 20251030
+  },
+  {
+    "id": 10514,
+    "sinnerId": 5,
+    "slotId": 14,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "Lobotomy E.G.O:: Hornet 【Alteration】",
+    "titleKo": "로보토미 E.G.O:: 호넷【변조】",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "bleed"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "L_CORP"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "wrath": 2,
+      "lust": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      8
+    ],
+    "hp": 72,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 9108,
+    "updatedDate": 20260305
+  },
+  {
+    "id": 10515,
+    "sinnerId": 5,
+    "slotId": 15,
+    "teamCodeEligible": true,
+    "name": "Meursault",
+    "nameKo": "뫼르소",
+    "title": "The Ring Fauvist Student",
+    "titleKo": "약지 야수파 스튜던트",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "sinking"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "RING_FINGER",
+      "RING_FINGER_FAUVISM"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 69,
+    "stagger": [
+      70,
+      40
+    ],
+    "season": 7,
+    "updatedDate": 20260416
+  },
+  {
+    "id": 10601,
+    "sinnerId": 6,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "LCB Sinner",
+    "titleKo": "LCB 수감자",
+    "star": 1,
+    "keywords": [
+      "rupture",
+      "sinking"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        2,
+        3
+      ],
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCB"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "lust": 1,
+      "sloth": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10602,
+    "sinnerId": 6,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "Kurokumo Clan Wakashu",
+    "titleKo": "흑운회 와카슈",
+    "star": 2,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLACK_CLOUD"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "sloth": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 76,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10603,
+    "sinnerId": 6,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "Tingtang Gang Gangleader",
+    "titleKo": "콩콩이파 두목",
+    "star": 3,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        3
+      ]
+    },
+    "associations": [
+      "KONG_KONG"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 76,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10604,
+    "sinnerId": 6,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "Liu Assoc. South Section 5",
+    "titleKo": "남부 리우 협회 5과",
+    "star": 2,
+    "keywords": [
+      "burn"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIU"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 76,
+    "stagger": [
+      70,
+      30
+    ],
+    "season": 0,
+    "updatedDate": 20230406
+  },
+  {
+    "id": 10605,
+    "sinnerId": 6,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "K Corp. Class 3 Excision Staff",
+    "titleKo": "K사 3등급 적출직 직원",
+    "star": 3,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "K_CORP"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      2,
+      6
+    ],
+    "hp": 99,
+    "stagger": [
+      50
+    ],
+    "season": 2,
+    "updatedDate": 20230629
+  },
+  {
+    "id": 10606,
+    "sinnerId": 6,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "W Corp. L2 Cleanup Agent",
+    "titleKo": "W사 2등급 정리 요원",
+    "star": 2,
+    "keywords": [
+      "rupture",
+      "charge"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        3
+      ],
+      "charge": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "W_CORP"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "pierce": 2
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 82,
+    "stagger": [
+      55,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230824
+  },
+  {
+    "id": 10607,
+    "sinnerId": 6,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "Hook Office Fixer",
+    "titleKo": "갈고리 사무소 해결사",
+    "star": 2,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "HOOK_OFFICE"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 69,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 9101,
+    "updatedDate": 20231026
+  },
+  {
+    "id": 10608,
+    "sinnerId": 6,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "Dieci Assoc. South Section 4",
+    "titleKo": "남부 디에치 협회 4과",
+    "star": 3,
+    "keywords": [
+      "sinking"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "DIECI"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 79,
+    "stagger": [
+      70,
+      30
+    ],
+    "season": 0,
+    "updatedDate": 20240125
+  },
+  {
+    "id": 10609,
+    "sinnerId": 6,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "District 20 Yurodivy",
+    "titleKo": "20구 유로지비",
+    "star": 3,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "YURODIVY"
+    ],
+    "atkTypes": {
+      "pierce": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 70,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 4,
+    "updatedDate": 20240613
+  },
+  {
+    "id": 10610,
+    "sinnerId": 6,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "Fanghunt Office Fixer",
+    "titleKo": "송곳니 사냥 사무소 해결사",
+    "star": 2,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "FANG_HUNT"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 73,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 5,
+    "updatedDate": 20241017
+  },
+  {
+    "id": 10611,
+    "sinnerId": 6,
+    "slotId": 11,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "Full-Stop Office Rep",
+    "titleKo": "마침표 사무소 대표",
+    "star": 3,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "FULL_STOP"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 70,
+    "stagger": [
+      70,
+      30
+    ],
+    "season": 9105,
+    "updatedDate": 20250109
+  },
+  {
+    "id": 10612,
+    "sinnerId": 6,
+    "slotId": 12,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "R Corp. 4th Pack Reindeer",
+    "titleKo": "R사 제 4무리 순록팀",
+    "star": 3,
+    "keywords": [
+      "sinking",
+      "charge"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        3
+      ]
+    },
+    "associations": [
+      "R_CORP"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gluttony": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 65,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20250430
+  },
+  {
+    "id": 10613,
+    "sinnerId": 6,
+    "slotId": 13,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "The Lord of Hongyuan",
+    "titleKo": "홍원 군주",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "poise"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "H_CORP"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      8
+    ],
+    "hp": 60,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 6,
+    "updatedDate": 20250814
+  },
+  {
+    "id": 10614,
+    "sinnerId": 6,
+    "slotId": 14,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "The House of Spiders: The Ring Nursefather",
+    "titleKo": "거미집 약지 아비",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "charge"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "RING_FINGER_PHYSICAL",
+      "RING_FINGER",
+      "SPIDER_HOUSE"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      50
+    ],
+    "season": 7,
+    "updatedDate": 20260402
+  },
+  {
+    "id": 10615,
+    "sinnerId": 6,
+    "slotId": 15,
+    "teamCodeEligible": true,
+    "name": "Hong Lu",
+    "nameKo": "홍루",
+    "title": "S Corp. Ch'unokkun",
+    "titleKo": "S사 추노꾼",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "S_CORP"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 84,
+    "stagger": [
+      55,
+      20
+    ],
+    "season": 7,
+    "updatedDate": 20260611
+  },
+  {
+    "id": 10701,
+    "sinnerId": 7,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "LCB Sinner",
+    "titleKo": "LCB 수감자",
+    "star": 1,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCB"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      2,
+      5
+    ],
+    "hp": 78,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10702,
+    "sinnerId": 7,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "Shi Assoc. South Section 5",
+    "titleKo": "남부 시 협회 5과",
+    "star": 2,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "SHI"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      2,
+      5
+    ],
+    "hp": 82,
+    "stagger": [
+      80,
+      60
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10703,
+    "sinnerId": 7,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "R Corp. 4th Pack Rabbit",
+    "titleKo": "R사 제 4무리 토끼팀",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "rupture",
+      "charge"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        2
+      ],
+      "rupture": [
+        3
+      ],
+      "charge": [
+        1
+      ]
+    },
+    "associations": [
+      "R_CORP"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gluttony": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10704,
+    "sinnerId": 7,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "N Corp. Kleinhammer",
+    "titleKo": "N사 작은 망치",
+    "star": 2,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1
+      ]
+    },
+    "associations": [
+      "N_CORP",
+      "N_CORP_FNATIC"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 76,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 1,
+    "updatedDate": 20230323
+  },
+  {
+    "id": 10705,
+    "sinnerId": 7,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "Lobotomy E.G.O:: Sunshower",
+    "titleKo": "로보토미 E.G.O:: 여우비",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "sinking"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        2,
+        3
+      ],
+      "sinking": [
+        1,
+        3
+      ]
+    },
+    "associations": [
+      "ATL"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      5
+    ],
+    "hp": 86,
+    "stagger": [
+      55,
+      20
+    ],
+    "season": 2,
+    "updatedDate": 20230608
+  },
+  {
+    "id": 10706,
+    "sinnerId": 7,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "Seven Assoc. South Section 4",
+    "titleKo": "남부 세븐 협회 4과",
+    "star": 2,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "SEVEN"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gluttony": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 76,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20230907
+  },
+  {
+    "id": 10707,
+    "sinnerId": 7,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "The Pequod Harpooneer",
+    "titleKo": "피쿼드호 작살잡이",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "PEQUOD_CREW"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "pride": 1,
+      "envy": 2
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 99,
+    "stagger": [
+      80
+    ],
+    "season": 3,
+    "updatedDate": 20231207
+  },
+  {
+    "id": 10708,
+    "sinnerId": 7,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "Öufi Assoc. South Section 3",
+    "titleKo": "남부 외우피 협회 3과",
+    "star": 3,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "OUFI"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "gloom": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 79,
+    "stagger": [
+      65,
+      35
+    ],
+    "updatedDate": 20240321
+  },
+  {
+    "id": 10709,
+    "sinnerId": 7,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "MultiCrack Office Fixer",
+    "titleKo": "멀티크랙 사무소 해결사",
+    "star": 2,
+    "keywords": [
+      "charge"
+    ],
+    "keywordSkills": {
+      "charge": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "MULTI_CRACK"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 71,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 4,
+    "updatedDate": 20240808
+  },
+  {
+    "id": 10710,
+    "sinnerId": 7,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "Wild Hunt",
+    "titleKo": "와일드헌트",
+    "star": 3,
+    "keywords": [
+      "sinking"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "WILD_HUNT",
+      "WUTHERING_HEIGHTS"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      8
+    ],
+    "hp": 73,
+    "stagger": [
+      65,
+      35,
+      20
+    ],
+    "season": 4,
+    "updatedDate": 20240822
+  },
+  {
+    "id": 10711,
+    "sinnerId": 7,
+    "slotId": 11,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "Full-Stop Office Fixer",
+    "titleKo": "마침표 사무소 해결사",
+    "star": 3,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "FULL_STOP"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "gloom": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      8
+    ],
+    "hp": 70,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 9105,
+    "updatedDate": 20250109
+  },
+  {
+    "id": 10712,
+    "sinnerId": 7,
+    "slotId": 12,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "Kurokumo Clan Wakashu",
+    "titleKo": "흑운회 와카슈",
+    "star": 3,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLACK_CLOUD"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 70,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 5,
+    "updatedDate": 20250206
+  },
+  {
+    "id": 10713,
+    "sinnerId": 7,
+    "slotId": 13,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "W Corp. L4 Cleanup Agent - CCA",
+    "titleKo": "W사 4등급 정리 요원 - CCA",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "charge"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "W_CORP"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 99,
+    "stagger": [
+      50
+    ],
+    "season": 6,
+    "updatedDate": 20251023
+  },
+  {
+    "id": 10714,
+    "sinnerId": 7,
+    "slotId": 14,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "Heishou Pack - You Branch Adept",
+    "titleKo": "흑수 - 유 필두",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "rupture"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "H_CORP",
+      "BLACK_BEAST_CHICKEN"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gluttony": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 92,
+    "stagger": [
+      70
+    ],
+    "season": 6,
+    "updatedDate": 20251120
+  },
+  {
+    "id": 10715,
+    "sinnerId": 7,
+    "slotId": 15,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "The Middle Big Brother",
+    "titleKo": "중지 작은 형님",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "bleed"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "MIDDLE_FINGER"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "envy": 2
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 90,
+    "stagger": [
+      50
+    ],
+    "season": 7,
+    "updatedDate": 20260430
+  },
+  {
+    "id": 10716,
+    "sinnerId": 7,
+    "slotId": 16,
+    "teamCodeEligible": true,
+    "name": "Heathcliff",
+    "nameKo": "히스클리프",
+    "title": "The House of Spiders: The Thumb Apprentice",
+    "titleKo": "거미집 엄지 제자",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "tremor"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "THUMB_FINGER",
+      "SPIDER_HOUSE"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "sloth": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 83,
+    "stagger": [
+      55,
+      20
+    ],
+    "season": 7,
+    "updatedDate": 20260625
+  },
+  {
+    "id": 10801,
+    "sinnerId": 8,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "LCB Sinner",
+    "titleKo": "LCB 수감자",
+    "star": 1,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCB"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      5,
+      8
+    ],
+    "hp": 78,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10802,
+    "sinnerId": 8,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "R Corp. 4th Pack Reindeer",
+    "titleKo": "R사 제 4무리 순록팀",
+    "star": 3,
+    "keywords": [
+      "sinking",
+      "charge"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "R_CORP"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 79,
+    "stagger": [
+      70,
+      30
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10803,
+    "sinnerId": 8,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "Shi Assoc. South Section 5",
+    "titleKo": "남부 시 협회 5과",
+    "star": 2,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "SHI"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      2,
+      5
+    ],
+    "hp": 82,
+    "stagger": [
+      80,
+      60
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10804,
+    "sinnerId": 8,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "LCCB Assistant Manager",
+    "titleKo": "LCCB 대리",
+    "star": 2,
+    "keywords": [
+      "tremor",
+      "rupture"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        2
+      ],
+      "rupture": [
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCC"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      2,
+      6
+    ],
+    "hp": 82,
+    "stagger": [
+      55,
+      20
+    ],
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10805,
+    "sinnerId": 8,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "Lobotomy E.G.O::Sloshing",
+    "titleKo": "로보토미 E.G.O:: 출렁임",
+    "star": 2,
+    "keywords": [
+      "tremor",
+      "rupture"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ],
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "ATL"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      2,
+      7
+    ],
+    "hp": 90,
+    "stagger": [
+      50,
+      20
+    ],
+    "season": 2,
+    "updatedDate": 20230615
+  },
+  {
+    "id": 10806,
+    "sinnerId": 8,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "Liu Assoc. South Section 4",
+    "titleKo": "남부 리우 협회 4과",
+    "star": 3,
+    "keywords": [
+      "burn"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIU"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 79,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20230706
+  },
+  {
+    "id": 10807,
+    "sinnerId": 8,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "Molar Boatworks Fixer",
+    "titleKo": "어금니 보트 센터 해결사",
+    "star": 3,
+    "keywords": [
+      "tremor",
+      "sinking"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2
+      ],
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "MOLAR"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 70,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 2,
+    "updatedDate": 20230727
+  },
+  {
+    "id": 10808,
+    "sinnerId": 8,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "The Pequod Captain",
+    "titleKo": "피쿼드호 선장",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "burn": [
+        2,
+        3
+      ],
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        3
+      ]
+    },
+    "associations": [
+      "PEQUOD_CREW"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 68,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 3,
+    "updatedDate": 20240208
+  },
+  {
+    "id": 10809,
+    "sinnerId": 8,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "Edgar Family Butler",
+    "titleKo": "에드가 가문 버틀러",
+    "star": 2,
+    "keywords": [
+      "sinking",
+      "poise"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LINTON"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gluttony": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 73,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 4,
+    "updatedDate": 20240418
+  },
+  {
+    "id": 10810,
+    "sinnerId": 8,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "Zwei Assoc. West Section 3",
+    "titleKo": "서부 츠바이 협회 3과",
+    "star": 3,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "ZWEI"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 93,
+    "stagger": [
+      55
+    ],
+    "season": 0,
+    "updatedDate": 20241003
+  },
+  {
+    "id": 10811,
+    "sinnerId": 8,
+    "slotId": 11,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "Kurokumo Clan Captain",
+    "titleKo": "흑운회 부조장",
+    "star": 3,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLACK_CLOUD"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 93,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 5,
+    "updatedDate": 20250206
+  },
+  {
+    "id": 10812,
+    "sinnerId": 8,
+    "slotId": 12,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "Family Hierarch Candidate",
+    "titleKo": "가주 후보",
+    "star": 3,
+    "keywords": [
+      "rupture",
+      "poise"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "FAMILY_GA",
+      "H_CORP"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 70,
+    "stagger": [
+      70,
+      40,
+      15
+    ],
+    "season": 6,
+    "updatedDate": 20250605
+  },
+  {
+    "id": 10813,
+    "sinnerId": 8,
+    "slotId": 13,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "Jeong's Office Rep",
+    "titleKo": "정사무소 대표",
+    "star": 3,
+    "keywords": [
+      "tremor",
+      "sinking"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ],
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "JEONG_OFFICE",
+      "OUFI_COOP"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "gloom": 1
+    },
+    "altSins": [
+      "envy"
+    ],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      8
+    ],
+    "hp": 88,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 9107,
+    "updatedDate": 20251106
+  },
+  {
+    "id": 10814,
+    "sinnerId": 8,
+    "slotId": 14,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "The House of Spiders: The Middle Apprentice",
+    "titleKo": "거미집 중지 제자",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "bleed"
+    ],
+    "keywordSkills": {
+      "burn": [
+        2,
+        3
+      ],
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "MIDDLE_FINGER",
+      "SPIDER_HOUSE"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 92,
+    "stagger": [
+      50,
+      30
+    ],
+    "season": 7,
+    "updatedDate": 20260122
+  },
+  {
+    "id": 10815,
+    "sinnerId": 8,
+    "slotId": 15,
+    "teamCodeEligible": true,
+    "name": "Ishmael",
+    "nameKo": "이스마엘",
+    "title": "LCD OSIR Team",
+    "titleKo": "LCD 현장추리팀",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCD",
+      "BLADE_LINEAGE"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 85,
+    "stagger": [
+      40
+    ],
+    "season": 7,
+    "updatedDate": 20260611
+  },
+  {
+    "id": 10901,
+    "sinnerId": 9,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "LCB Sinner",
+    "titleKo": "LCB 수감자",
+    "star": 1,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCB"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      2,
+      5
+    ],
+    "hp": 78,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10902,
+    "sinnerId": 9,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "Kurokumo Clan Wakashu",
+    "titleKo": "흑운회 와카슈",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "BLACK_CLOUD"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      2,
+      5
+    ],
+    "hp": 86,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10903,
+    "sinnerId": 9,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "LCCB Assistant Manager",
+    "titleKo": "LCCB 대리",
+    "star": 2,
+    "keywords": [],
+    "keywordSkills": {},
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCC"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 63,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 10904,
+    "sinnerId": 9,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "N Corp. Mittelhammer",
+    "titleKo": "N사 중간 망치",
+    "star": 2,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "N_CORP",
+      "N_CORP_FNATIC"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 69,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 1,
+    "updatedDate": 20230309
+  },
+  {
+    "id": 10905,
+    "sinnerId": 9,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "Rosespanner Workshop Rep",
+    "titleKo": "장미스패너 공방 대표",
+    "star": 3,
+    "keywords": [
+      "tremor",
+      "charge"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        3
+      ]
+    },
+    "associations": [
+      "TROUBLE_SHOOTER"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "gloom": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      6
+    ],
+    "hp": 73,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 2,
+    "updatedDate": 20230601
+  },
+  {
+    "id": 10906,
+    "sinnerId": 9,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "Zwei Assoc. South Section 5",
+    "titleKo": "남부 츠바이 협회 5과",
+    "star": 2,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "ZWEI"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      2,
+      4
+    ],
+    "hp": 88,
+    "stagger": [
+      55,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230713
+  },
+  {
+    "id": 10907,
+    "sinnerId": 9,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "Dieci Assoc. South Section 4",
+    "titleKo": "남부 디에치 협회 4과",
+    "star": 3,
+    "keywords": [
+      "sinking"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "DIECI"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 88,
+    "stagger": [
+      50
+    ],
+    "season": 0,
+    "updatedDate": 20230921
+  },
+  {
+    "id": 10908,
+    "sinnerId": 9,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "Liu Assoc. South Section 4 Director",
+    "titleKo": "남부 리우 협회 4과 부장",
+    "star": 3,
+    "keywords": [
+      "burn"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LIU"
+    ],
+    "atkTypes": {
+      "pierce": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 79,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20240307
+  },
+  {
+    "id": 10909,
+    "sinnerId": 9,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "T Corp. Class 2 Collection Staff",
+    "titleKo": "T사 2등급 징수직 직원",
+    "star": 2,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "T_CORP"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 86,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 0,
+    "updatedDate": 20240627
+  },
+  {
+    "id": 10910,
+    "sinnerId": 9,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "Devyat' Assoc. North Section 3",
+    "titleKo": "북부 제뱌찌 협회 3과",
+    "star": 3,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "DEVYAT"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "gluttony": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 81,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 0,
+    "updatedDate": 20240919
+  },
+  {
+    "id": 10911,
+    "sinnerId": 9,
+    "slotId": 11,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "The Princess of La Manchaland",
+    "titleKo": "라만차랜드 공주",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "rupture"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "LA_MANCHA_LAND"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 79,
+    "stagger": [
+      70,
+      30
+    ],
+    "season": 5,
+    "updatedDate": 20241114
+  },
+  {
+    "id": 10913,
+    "sinnerId": 9,
+    "slotId": 13,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "Lobotomy E.G.O:: The Sword Sharpened with Tears",
+    "titleKo": "로보토미 E.G.O:: 눈물로 벼려낸 검",
+    "star": 3,
+    "keywords": [
+      "sinking",
+      "charge"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "L_CORP"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "gloom": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 0.5,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 90,
+    "stagger": [
+      50
+    ],
+    "season": 9106,
+    "updatedDate": 20250717
+  },
+  {
+    "id": 10914,
+    "sinnerId": 9,
+    "slotId": 14,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "R Corp. 4th Pack Reindeer",
+    "titleKo": "R사 제 4무리 순록팀",
+    "star": 3,
+    "keywords": [
+      "sinking",
+      "charge"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2,
+        3
+      ],
+      "charge": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "R_CORP"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 86,
+    "stagger": [
+      70,
+      35
+    ],
+    "season": 0,
+    "updatedDate": 20251218
+  },
+  {
+    "id": 10915,
+    "sinnerId": 9,
+    "slotId": 15,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "The Ring Fauvist Docent",
+    "titleKo": "약지 야수파 도슨트",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "sinking"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "sinking": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "RING_FINGER",
+      "RING_FINGER_FAUVISM"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 71,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 7,
+    "updatedDate": 20260416
+  },
+  {
+    "id": 10916,
+    "sinnerId": 9,
+    "slotId": 16,
+    "teamCodeEligible": true,
+    "name": "Rodion",
+    "nameKo": "로쟈",
+    "title": "The House of Spiders: The Thumb Nursefather",
+    "titleKo": "거미집 엄지 아비",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "tremor"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "THUMB_FINGER",
+      "SPIDER_HOUSE"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "pride": 1
+    },
+    "altSins": [
+      "lust"
+    ],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      60
+    ],
+    "season": 7,
+    "updatedDate": 20260625
+  },
+  {
+    "id": 11001,
+    "sinnerId": 10,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "LCB Sinner",
+    "titleKo": "LCB 수감자",
+    "star": 1,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        3
+      ]
+    },
+    "associations": [
+      "LIMBUS_COMPANY",
+      "LIMBUS_COMPANY_LCB"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 60,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 11002,
+    "sinnerId": 10,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "Blade Lineage Salsu",
+    "titleKo": "검계 살수",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        3
+      ],
+      "poise": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "BLADE_LINEAGE"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      2,
+      5
+    ],
+    "hp": 86,
+    "stagger": [
+      60,
+      30
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 11003,
+    "sinnerId": 10,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "Zwei Assoc. South Section 6",
+    "titleKo": "남부 츠바이 협회 6과",
+    "star": 2,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "ZWEI"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "sloth": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      2,
+      4
+    ],
+    "hp": 88,
+    "stagger": [
+      55,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 11004,
+    "sinnerId": 10,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "Los Mariachis Jefe",
+    "titleKo": "마리아치 보스",
+    "star": 2,
+    "keywords": [
+      "sinking",
+      "poise"
+    ],
+    "keywordSkills": {
+      "sinking": [
+        1,
+        2
+      ],
+      "poise": [
+        2
+      ]
+    },
+    "associations": [
+      "MARIACHI"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "sloth": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      2,
+      3
+    ],
+    "hp": 95,
+    "stagger": [
+      50
+    ],
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 11005,
+    "sinnerId": 10,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "The One Who Shall Grip",
+    "titleKo": "쥐어들 자",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "bleed"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "bleed": [
+        2
+      ]
+    },
+    "associations": [
+      "N_CORP",
+      "N_CORP_FNATIC"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      8
+    ],
+    "hp": 79,
+    "stagger": [
+      70,
+      30
+    ],
+    "season": 1,
+    "updatedDate": 20230504
+  },
+  {
+    "id": 11006,
+    "sinnerId": 10,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "Lobotomy E.G.O::Red Sheet",
+    "titleKo": "로보토미 E.G.O:: 홍적",
+    "star": 2,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        3
+      ]
+    },
+    "associations": [
+      "ATL"
+    ],
+    "atkTypes": {
+      "pierce": 1,
+      "blunt": 2
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 76,
+    "stagger": [
+      70,
+      30
+    ],
+    "season": 2,
+    "updatedDate": 20230629
+  },
+  {
+    "id": 11007,
+    "sinnerId": 10,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "Molar Boatworks Fixer",
+    "titleKo": "어금니 보트 센터 해결사",
+    "star": 2,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2
+      ]
+    },
+    "associations": [
+      "MOLAR"
+    ],
+    "atkTypes": {
+      "pierce": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 69,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 2,
+    "updatedDate": 20230727
+  },
+  {
+    "id": 11008,
+    "sinnerId": 10,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "Cinq Assoc. South Section 4 Director",
+    "titleKo": "남부 섕크 협회 4과 부장",
+    "star": 3,
+    "keywords": [
+      "poise"
+    ],
+    "keywordSkills": {
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "CINQ"
+    ],
+    "atkTypes": {
+      "pierce": 3
+    },
+    "atkSins": {
+      "lust": 1,
+      "gluttony": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      8
+    ],
+    "hp": 79,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 0,
+    "updatedDate": 20231221
+  },
+  {
+    "id": 11009,
+    "sinnerId": 10,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "Dawn Office Fixer",
+    "titleKo": "새벽 사무소 해결사",
+    "star": 3,
+    "keywords": [
+      "burn"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "DAWN"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "pierce": 1
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gloom": 1,
+      "envy": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 66,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 9103,
+    "updatedDate": 20240502
+  },
+  {
+    "id": 11010,
+    "sinnerId": 10,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "Zwei Assoc. West Section 3",
+    "titleKo": "서부 츠바이 협회 3과",
+    "star": 2,
+    "keywords": [
+      "tremor"
+    ],
+    "keywordSkills": {
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "ZWEI"
+    ],
+    "atkTypes": {
+      "slash": 2,
+      "blunt": 1
+    },
+    "atkSins": {
+      "lust": 1,
+      "sloth": 1,
+      "gloom": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 86,
+    "stagger": [
+      60
+    ],
+    "season": 5,
+    "updatedDate": 20241010
+  },
+  {
+    "id": 11011,
+    "sinnerId": 10,
+    "slotId": 11,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "Devyat' Assoc. North Section 3",
+    "titleKo": "북부 제뱌찌 협회 3과",
+    "star": 3,
+    "keywords": [
+      "rupture"
+    ],
+    "keywordSkills": {
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "DEVYAT"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "gluttony": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 1,
+      "blunt": 0.5
+    },
+    "speed": [
+      3,
+      7
+    ],
+    "hp": 73,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20241128
+  },
+  {
+    "id": 11012,
+    "sinnerId": 10,
+    "slotId": 12,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "The Middle Little Brother",
+    "titleKo": "중지 작은 아우",
+    "star": 3,
+    "keywords": [
+      "bleed"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "MIDDLE_FINGER"
+    ],
+    "atkTypes": {
+      "blunt": 3
+    },
+    "atkSins": {
+      "gluttony": 1,
+      "envy": 2
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 1,
+      "pierce": 2,
+      "blunt": 0.5
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 92,
+    "stagger": [
+      50,
+      20
+    ],
+    "season": 0,
+    "updatedDate": 20250403
+  },
+  {
+    "id": 11013,
+    "sinnerId": 10,
+    "slotId": 13,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "The Thumb East Soldato II",
+    "titleKo": "동부 엄지 솔다토II",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "tremor"
+    ],
+    "keywordSkills": {
+      "burn": [
+        2,
+        3
+      ],
+      "tremor": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "THUMB_FINGER"
+    ],
+    "atkTypes": {
+      "slash": 1,
+      "pierce": 2
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "sloth": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 2,
+      "pierce": 0.5,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 79,
+    "stagger": [
+      70,
+      40,
+      20
+    ],
+    "season": 6,
+    "updatedDate": 20250619
+  },
+  {
+    "id": 11014,
+    "sinnerId": 10,
+    "slotId": 14,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "Heishou Pack - You Branch",
+    "titleKo": "흑수 - 유",
+    "star": 3,
+    "keywords": [
+      "burn",
+      "rupture"
+    ],
+    "keywordSkills": {
+      "burn": [
+        1,
+        2,
+        3
+      ],
+      "rupture": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "BLACK_BEAST_CHICKEN",
+      "H_CORP"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "lust": 1,
+      "gluttony": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 1,
+      "blunt": 2
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 75,
+    "stagger": [
+      65,
+      35,
+      15
+    ],
+    "season": 6,
+    "updatedDate": 20250828
+  },
+  {
+    "id": 11015,
+    "sinnerId": 10,
+    "slotId": 15,
+    "teamCodeEligible": true,
+    "name": "Sinclair",
+    "nameKo": "싱클레어",
+    "title": "The House of Spiders: The Pinky Apprentice",
+    "titleKo": "거미집 소지 제자",
+    "star": 3,
+    "keywords": [
+      "bleed",
+      "poise"
+    ],
+    "keywordSkills": {
+      "bleed": [
+        1,
+        2,
+        3
+      ],
+      "poise": [
+        1,
+        2,
+        3
+      ]
+    },
+    "associations": [
+      "SPIDER_HOUSE"
+    ],
+    "atkTypes": {
+      "slash": 3
+    },
+    "atkSins": {
+      "wrath": 1,
+      "gloom": 1,
+      "pride": 1
+    },
+    "altSins": [],
+    "resists": {
+      "slash": 0.5,
+      "pierce": 2,
+      "blunt": 1
+    },
+    "speed": [
+      4,
+      6
+    ],
+    "hp": 66,
+    "stagger": [
+      65,
+      35
+    ],
+    "season": 7,
+    "updatedDate": 20260205
+  }
+]

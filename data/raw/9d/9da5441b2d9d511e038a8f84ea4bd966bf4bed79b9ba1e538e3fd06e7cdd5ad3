@@ -1,0 +1,1964 @@
+[
+  {
+    "id": 20101,
+    "sinnerId": 1,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Crow’s Eye View",
+    "nameKo": "오감도",
+    "rarity": "zayin",
+    "sin": "sloth",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 1,
+      "sloth": 3
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20102,
+    "sinnerId": 1,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "4th Match Flame",
+    "nameKo": "4번째 성냥불",
+    "rarity": "teth",
+    "sin": "wrath",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 5,
+      "sloth": 1,
+      "gluttony": 1
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20103,
+    "sinnerId": 1,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Wishing Cairn",
+    "nameKo": "소망석",
+    "rarity": "teth",
+    "sin": "sloth",
+    "attackType": "pierce",
+    "resourceCost": {
+      "gloom": 1,
+      "sloth": 4
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20104,
+    "sinnerId": 1,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Dimension Shredder",
+    "nameKo": "차원찢개",
+    "rarity": "he",
+    "sin": "pride",
+    "attackType": "pierce",
+    "resourceCost": {
+      "sloth": 3,
+      "gluttony": 3
+    },
+    "season": 0,
+    "updatedDate": 20230518
+  },
+  {
+    "id": 20105,
+    "sinnerId": 1,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Sunshower",
+    "nameKo": "여우비",
+    "rarity": "waw",
+    "sin": "sloth",
+    "attackType": "pierce",
+    "resourceCost": {
+      "sloth": 4,
+      "gluttony": 2,
+      "gloom": 2,
+      "pride": 2
+    },
+    "season": 2,
+    "updatedDate": 20230615
+  },
+  {
+    "id": 20106,
+    "sinnerId": 1,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Bygone Days",
+    "nameKo": "지난 날",
+    "rarity": "zayin",
+    "sin": "gloom",
+    "attackType": "pierce",
+    "resourceCost": {
+      "sloth": 3,
+      "gloom": 3
+    },
+    "season": 4,
+    "updatedDate": 20240404
+  },
+  {
+    "id": 20107,
+    "sinnerId": 1,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Fell Bullet",
+    "nameKo": "흉탄",
+    "rarity": "he",
+    "sin": "pride",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 2,
+      "pride": 6
+    },
+    "season": 5,
+    "updatedDate": 20241114
+  },
+  {
+    "id": 20109,
+    "sinnerId": 1,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Solemn Lament",
+    "nameKo": "엄숙한 애도",
+    "rarity": "he",
+    "sin": "gloom",
+    "attackType": "pierce",
+    "resourceCost": {
+      "sloth": 1,
+      "gloom": 4,
+      "pride": 2
+    },
+    "season": 9109,
+    "updatedDate": 20260709
+  },
+  {
+    "id": 20201,
+    "sinnerId": 2,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Representation Emitter",
+    "nameKo": "표상 방출기",
+    "rarity": "zayin",
+    "sin": "pride",
+    "attackType": "blunt",
+    "resourceCost": {
+      "gluttony": 2,
+      "pride": 4
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20202,
+    "sinnerId": 2,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Fluid Sac",
+    "nameKo": "물주머니",
+    "rarity": "he",
+    "sin": "gloom",
+    "attackType": "blunt",
+    "resourceCost": {
+      "lust": 2,
+      "gloom": 4,
+      "envy": 3
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20203,
+    "sinnerId": 2,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Hex Nail",
+    "nameKo": "저주못",
+    "rarity": "teth",
+    "sin": "envy",
+    "attackType": "pierce",
+    "resourceCost": {
+      "envy": 6
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20204,
+    "sinnerId": 2,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Telepole",
+    "nameKo": "전봇대",
+    "rarity": "he",
+    "sin": "envy",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 1,
+      "lust": 3,
+      "envy": 2
+    },
+    "season": 0,
+    "updatedDate": 20230406
+  },
+  {
+    "id": 20206,
+    "sinnerId": 2,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Everlasting",
+    "nameKo": "영속",
+    "rarity": "waw",
+    "sin": "sloth",
+    "attackType": "blunt",
+    "resourceCost": {
+      "lust": 2,
+      "sloth": 4,
+      "gloom": 2,
+      "pride": 3
+    },
+    "season": 4,
+    "updatedDate": 20240613
+  },
+  {
+    "id": 20207,
+    "sinnerId": 2,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Lasso",
+    "nameKo": "올가미",
+    "rarity": "teth",
+    "sin": "gluttony",
+    "attackType": "slash",
+    "resourceCost": {
+      "lust": 1,
+      "gluttony": 3,
+      "envy": 2
+    },
+    "season": 5,
+    "updatedDate": 20241017
+  },
+  {
+    "id": 20208,
+    "sinnerId": 2,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Thoracalgia",
+    "nameKo": "흉통",
+    "rarity": "he",
+    "sin": "pride",
+    "attackType": "pierce",
+    "resourceCost": {
+      "sloth": 1,
+      "gloom": 1,
+      "pride": 5
+    },
+    "season": 5,
+    "updatedDate": 20250220
+  },
+  {
+    "id": 20209,
+    "sinnerId": 2,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Command : Meltdown",
+    "nameKo": "명령 : 용해",
+    "rarity": "he",
+    "sin": "gluttony",
+    "attackType": "pierce",
+    "resourceCost": {
+      "sloth": 1,
+      "gluttony": 5,
+      "pride": 2
+    },
+    "season": 8000,
+    "updatedDate": 20250925
+  },
+  {
+    "id": 20210,
+    "sinnerId": 2,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Ardor Blossom Star",
+    "nameKo": "홍염살",
+    "rarity": "he",
+    "sin": "wrath",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 3,
+      "sloth": 2,
+      "pride": 2
+    },
+    "season": 7,
+    "updatedDate": 20260319
+  },
+  {
+    "id": 21101,
+    "sinnerId": 11,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "To Páthos Máthos",
+    "nameKo": "토 파토스 마토스",
+    "rarity": "zayin",
+    "sin": "pride",
+    "attackType": "pierce",
+    "resourceCost": {
+      "sloth": 2,
+      "pride": 2
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 21102,
+    "sinnerId": 11,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Ebony Stem",
+    "nameKo": "검은줄기",
+    "rarity": "he",
+    "sin": "gluttony",
+    "attackType": "pierce",
+    "resourceCost": {
+      "lust": 2,
+      "gluttony": 3,
+      "gloom": 1,
+      "pride": 4
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 21103,
+    "sinnerId": 11,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Ya Śūnyatā Tad Rūpam",
+    "nameKo": "공즉시색",
+    "rarity": "teth",
+    "sin": "lust",
+    "attackType": "slash",
+    "resourceCost": {
+      "lust": 2,
+      "sloth": 2,
+      "pride": 2
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 21104,
+    "sinnerId": 11,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Sunshower",
+    "nameKo": "여우비",
+    "rarity": "teth",
+    "sin": "gluttony",
+    "attackType": "pierce",
+    "resourceCost": {
+      "sloth": 2,
+      "gluttony": 2,
+      "gloom": 1
+    },
+    "season": 2,
+    "updatedDate": 20230608
+  },
+  {
+    "id": 21105,
+    "sinnerId": 11,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Holiday",
+    "nameKo": "홀리데이",
+    "rarity": "he",
+    "sin": "wrath",
+    "attackType": "blunt",
+    "resourceCost": {
+      "lust": 2,
+      "sloth": 1,
+      "pride": 3,
+      "envy": 2
+    },
+    "season": 3,
+    "updatedDate": 20231228
+  },
+  {
+    "id": 21106,
+    "sinnerId": 11,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Binds",
+    "nameKo": "구속",
+    "rarity": "waw",
+    "sin": "pride",
+    "attackType": "blunt",
+    "resourceCost": {
+      "lust": 1,
+      "wrath": 1,
+      "sloth": 4,
+      "pride": 4
+    },
+    "season": 4,
+    "updatedDate": 20240411
+  },
+  {
+    "id": 21107,
+    "sinnerId": 11,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Dimension Shredder",
+    "nameKo": "차원찢개",
+    "rarity": "he",
+    "sin": "envy",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 1,
+      "gloom": 3,
+      "pride": 1,
+      "envy": 4
+    },
+    "season": 4,
+    "updatedDate": 20240808
+  },
+  {
+    "id": 21108,
+    "sinnerId": 11,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Magic Bullet",
+    "nameKo": "마탄",
+    "rarity": "he",
+    "sin": "pride",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 2,
+      "lust": 2,
+      "pride": 4
+    },
+    "season": 9105,
+    "updatedDate": 20250109
+  },
+  {
+    "id": 21201,
+    "sinnerId": 12,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Suddenly, One Day",
+    "nameKo": "어느날 갑자기",
+    "rarity": "zayin",
+    "sin": "sloth",
+    "attackType": "blunt",
+    "resourceCost": {
+      "lust": 3,
+      "gloom": 1
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 21202,
+    "sinnerId": 12,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Legerdemain",
+    "nameKo": "눈속임",
+    "rarity": "zayin",
+    "sin": "gluttony",
+    "attackType": "blunt",
+    "resourceCost": {
+      "sloth": 1,
+      "gluttony": 3
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 21203,
+    "sinnerId": 12,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Lantern",
+    "nameKo": "초롱",
+    "rarity": "teth",
+    "sin": "gluttony",
+    "attackType": "pierce",
+    "resourceCost": {
+      "sloth": 1,
+      "gluttony": 4
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 21204,
+    "sinnerId": 12,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "AEDD",
+    "rarity": "he",
+    "sin": "gloom",
+    "attackType": "blunt",
+    "resourceCost": {
+      "gloom": 3,
+      "envy": 3
+    },
+    "season": 2,
+    "updatedDate": 20230615
+  },
+  {
+    "id": 21205,
+    "sinnerId": 12,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Garden of Thorns",
+    "nameKo": "가시 화원",
+    "rarity": "waw",
+    "sin": "lust",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 2,
+      "lust": 2,
+      "sloth": 2,
+      "gluttony": 2,
+      "gloom": 2,
+      "pride": 2,
+      "envy": 2
+    },
+    "season": 3,
+    "updatedDate": 20240314
+  },
+  {
+    "id": 21206,
+    "sinnerId": 12,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Bygone Days",
+    "nameKo": "지난 날",
+    "rarity": "teth",
+    "sin": "gloom",
+    "attackType": "pierce",
+    "resourceCost": {
+      "lust": 2,
+      "gloom": 4
+    },
+    "season": 4,
+    "updatedDate": 20240404
+  },
+  {
+    "id": 21207,
+    "sinnerId": 12,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Solemn Lament",
+    "nameKo": "엄숙한 애도",
+    "rarity": "he",
+    "sin": "gloom",
+    "attackType": "blunt",
+    "resourceCost": {
+      "lust": 1,
+      "sloth": 2,
+      "gloom": 2,
+      "envy": 2
+    },
+    "season": 9104,
+    "updatedDate": 20240905
+  },
+  {
+    "id": 21208,
+    "sinnerId": 12,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Christmas Nightmare",
+    "nameKo": "크리스마스 악몽",
+    "rarity": "he",
+    "sin": "sloth",
+    "attackType": "slash",
+    "resourceCost": {
+      "sloth": 2,
+      "gluttony": 2,
+      "gloom": 2,
+      "pride": 2
+    },
+    "season": 5,
+    "updatedDate": 20241226
+  },
+  {
+    "id": 21209,
+    "sinnerId": 12,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Unbrilliant Glory",
+    "nameKo": "눈부시지 않은 영광",
+    "rarity": "waw",
+    "sin": "sloth",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 2,
+      "sloth": 3,
+      "pride": 2
+    },
+    "season": 8000,
+    "updatedDate": 20250925
+  },
+  {
+    "id": 20205,
+    "sinnerId": 2,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "9:2",
+    "nameKo": "9장 2절",
+    "rarity": "teth",
+    "sin": "lust",
+    "attackType": "slash",
+    "resourceCost": {
+      "lust": 1,
+      "gluttony": 3,
+      "pride": 1
+    },
+    "season": 3,
+    "updatedDate": 20231123
+  },
+  {
+    "id": 20605,
+    "sinnerId": 6,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Effervescent Corrosion",
+    "nameKo": "들끓는 부식",
+    "rarity": "he",
+    "sin": "gluttony",
+    "attackType": "pierce",
+    "resourceCost": {
+      "gluttony": 6,
+      "gloom": 1
+    },
+    "season": 3,
+    "updatedDate": 20231123
+  },
+  {
+    "id": 20406,
+    "sinnerId": 4,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Blind Obsession",
+    "nameKo": "맹목",
+    "rarity": "teth",
+    "sin": "pride",
+    "attackType": "slash",
+    "resourceCost": {
+      "gloom": 2,
+      "pride": 2,
+      "envy": 2
+    },
+    "season": 3,
+    "updatedDate": 20231130
+  },
+  {
+    "id": 20805,
+    "sinnerId": 8,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Blind Obsession",
+    "nameKo": "맹목",
+    "rarity": "waw",
+    "sin": "pride",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 2,
+      "gloom": 3,
+      "pride": 3,
+      "envy": 3
+    },
+    "season": 3,
+    "updatedDate": 20231130
+  },
+  {
+    "id": 20904,
+    "sinnerId": 9,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Effervescent Corrosion",
+    "nameKo": "들끓는 부식",
+    "rarity": "teth",
+    "sin": "gluttony",
+    "attackType": "blunt",
+    "resourceCost": {
+      "sloth": 2,
+      "gloom": 2,
+      "pride": 2
+    },
+    "season": 3,
+    "updatedDate": 20231130
+  },
+  {
+    "id": 21005,
+    "sinnerId": 10,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "9:2",
+    "nameKo": "9장 2절",
+    "rarity": "he",
+    "sin": "lust",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 2,
+      "lust": 5,
+      "envy": 1
+    },
+    "season": 3,
+    "updatedDate": 20231130
+  },
+  {
+    "id": 20308,
+    "sinnerId": 3,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Red Sheet",
+    "nameKo": "홍적",
+    "rarity": "he",
+    "sin": "gluttony",
+    "attackType": "slash",
+    "resourceCost": {
+      "lust": 1,
+      "gluttony": 5,
+      "gloom": 2,
+      "pride": 1
+    },
+    "season": 6,
+    "updatedDate": 20250522
+  },
+  {
+    "id": 20809,
+    "sinnerId": 8,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Hundred-Footed Death Maggot [蝍蛆殺]",
+    "nameKo": "즉저살 [蝍蛆殺]",
+    "rarity": "zayin",
+    "sin": "gloom",
+    "attackType": "blunt",
+    "resourceCost": {
+      "sloth": 2,
+      "pride": 2
+    },
+    "season": 6,
+    "updatedDate": 20250522
+  },
+  {
+    "id": 20608,
+    "sinnerId": 6,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Tears of the Tarnished Blood [汚血泣淚]",
+    "nameKo": "오혈읍루 [汚血泣淚]",
+    "rarity": "waw",
+    "sin": "gluttony",
+    "attackType": "pierce",
+    "resourceCost": {
+      "gluttony": 5,
+      "gloom": 1,
+      "envy": 1
+    },
+    "season": 6,
+    "updatedDate": 20250529
+  },
+  {
+    "id": 21008,
+    "sinnerId": 10,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Tears of the Tarnished Blood [汚血泣淚]",
+    "nameKo": "오혈읍루 [汚血泣淚]",
+    "rarity": "waw",
+    "sin": "gluttony",
+    "attackType": "pierce",
+    "resourceCost": {
+      "lust": 2,
+      "gluttony": 6,
+      "pride": 2
+    },
+    "season": 6,
+    "updatedDate": 20250529
+  },
+  {
+    "id": 20709,
+    "sinnerId": 7,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Move-in Reg.",
+    "nameKo": "입주 신고",
+    "rarity": "teth",
+    "sin": "envy",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 2,
+      "gluttony": 1,
+      "envy": 3
+    },
+    "season": 7,
+    "updatedDate": 20260108
+  },
+  {
+    "id": 21109,
+    "sinnerId": 11,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "I'll Go fer Scissors. How 'Bout You?",
+    "nameKo": "난 가위를 낼게, 너는?",
+    "rarity": "zayin",
+    "sin": "envy",
+    "attackType": "slash",
+    "resourceCost": {
+      "envy": 3,
+      "lust": 1
+    },
+    "season": 7,
+    "updatedDate": 20260108
+  },
+  {
+    "id": 20409,
+    "sinnerId": 4,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Great Trichiliocosm [三千大世界]",
+    "nameKo": "삼천대세계 [三千大世界]",
+    "rarity": "waw",
+    "sin": "wrath",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 4,
+      "lust": 4,
+      "pride": 4
+    },
+    "season": 7,
+    "updatedDate": 20260115
+  },
+  {
+    "id": 20108,
+    "sinnerId": 1,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Great Trichiliocosm [三千大世界]",
+    "nameKo": "삼천대세계 [三千大世界]",
+    "rarity": "waw",
+    "sin": "wrath",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 4,
+      "gloom": 2,
+      "pride": 2,
+      "envy": 4
+    },
+    "season": 7,
+    "updatedDate": 20260115
+  },
+  {
+    "id": 20301,
+    "sinnerId": 3,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "La Sangre de Sancho",
+    "nameKo": "라 샹그레 데 산쵸",
+    "rarity": "zayin",
+    "sin": "lust",
+    "attackType": "pierce",
+    "resourceCost": {
+      "lust": 2,
+      "pride": 2
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20302,
+    "sinnerId": 3,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Fluid Sac",
+    "nameKo": "물주머니",
+    "rarity": "he",
+    "sin": "gloom",
+    "attackType": "blunt",
+    "resourceCost": {
+      "gloom": 4,
+      "pride": 2,
+      "lust": 1
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20303,
+    "sinnerId": 3,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Telepole",
+    "nameKo": "전봇대",
+    "rarity": "he",
+    "sin": "envy",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 1,
+      "gloom": 2,
+      "envy": 2
+    },
+    "season": 0,
+    "updatedDate": 20230330
+  },
+  {
+    "id": 20304,
+    "sinnerId": 3,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Lifetime Stew",
+    "nameKo": "평생 스튜",
+    "rarity": "teth",
+    "sin": "lust",
+    "attackType": "blunt",
+    "resourceCost": {
+      "lust": 5
+    },
+    "season": 1,
+    "updatedDate": 20230420
+  },
+  {
+    "id": 20305,
+    "sinnerId": 3,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Wishing Cairn",
+    "nameKo": "소망석",
+    "rarity": "teth",
+    "sin": "sloth",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 2,
+      "sloth": 2,
+      "pride": 1
+    },
+    "season": 0,
+    "updatedDate": 20240215
+  },
+  {
+    "id": 20306,
+    "sinnerId": 3,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Electric Screaming",
+    "nameKo": "전기울음",
+    "rarity": "teth",
+    "sin": "envy",
+    "attackType": "pierce",
+    "resourceCost": {
+      "pride": 2,
+      "envy": 4
+    },
+    "season": 4,
+    "updatedDate": 20230411
+  },
+  {
+    "id": 20307,
+    "sinnerId": 3,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Yearning-Mircalla",
+    "nameKo": "갈망-미르칼라",
+    "rarity": "waw",
+    "sin": "lust",
+    "attackType": "pierce",
+    "resourceCost": {
+      "lust": 5,
+      "gluttony": 3,
+      "pride": 2,
+      "envy": 2
+    },
+    "season": 5,
+    "updatedDate": 20241024
+  },
+  {
+    "id": 20309,
+    "sinnerId": 3,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "In the Name of Love and Hate",
+    "nameKo": "사랑과 증오의 이름으로",
+    "rarity": "waw",
+    "sin": "envy",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 2,
+      "gloom": 2,
+      "pride": 2,
+      "envy": 6
+    },
+    "season": 9106,
+    "updatedDate": 20250717
+  },
+  {
+    "id": 20401,
+    "sinnerId": 4,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Forest for the Flames",
+    "nameKo": "삼라염상",
+    "rarity": "zayin",
+    "sin": "lust",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 2,
+      "lust": 2
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20402,
+    "sinnerId": 4,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "4th Match Flame",
+    "nameKo": "4번째 성냥불",
+    "rarity": "he",
+    "sin": "wrath",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 4,
+      "pride": 2
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20403,
+    "sinnerId": 4,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Red Eyes",
+    "nameKo": "적안",
+    "rarity": "teth",
+    "sin": "lust",
+    "attackType": "slash",
+    "resourceCost": {
+      "lust": 2,
+      "gluttony": 2,
+      "envy": 1
+    },
+    "season": 0,
+    "updatedDate": 20230629
+  },
+  {
+    "id": 20404,
+    "sinnerId": 4,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Red Eyes (Open)",
+    "nameKo": "적안(開)",
+    "rarity": "he",
+    "sin": "envy",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 2,
+      "lust": 2,
+      "envy": 3
+    },
+    "season": 0,
+    "updatedDate": 20230629
+  },
+  {
+    "id": 20405,
+    "sinnerId": 4,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Soda",
+    "nameKo": "소다",
+    "rarity": "zayin",
+    "sin": "gloom",
+    "attackType": "pierce",
+    "resourceCost": {
+      "gluttony": 2,
+      "pride": 2,
+      "envy": 2
+    },
+    "season": 2,
+    "updatedDate": 20230727
+  },
+  {
+    "id": 20407,
+    "sinnerId": 4,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Contempt, Awe",
+    "nameKo": "경멸, 경외",
+    "rarity": "waw",
+    "sin": "lust",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 3,
+      "lust": 4,
+      "pride": 4,
+      "envy": 3
+    },
+    "season": 4,
+    "updatedDate": 20240711
+  },
+  {
+    "id": 20408,
+    "sinnerId": 4,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Thoracalgia",
+    "nameKo": "흉통",
+    "rarity": "he",
+    "sin": "pride",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 1,
+      "lust": 1,
+      "pride": 5
+    },
+    "season": 5,
+    "updatedDate": 20250123
+  },
+  {
+    "id": 20501,
+    "sinnerId": 5,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Chains of Others",
+    "nameKo": "타인의 사슬",
+    "rarity": "zayin",
+    "sin": "pride",
+    "attackType": "blunt",
+    "resourceCost": {
+      "sloth": 1,
+      "gloom": 1,
+      "envy": 2
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20502,
+    "sinnerId": 5,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Screwloose Wallop",
+    "nameKo": "나사빠진 일격",
+    "rarity": "teth",
+    "sin": "envy",
+    "attackType": "blunt",
+    "resourceCost": {
+      "sloth": 2,
+      "pride": 1,
+      "envy": 2
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20503,
+    "sinnerId": 5,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Pursuance",
+    "nameKo": "집행",
+    "rarity": "he",
+    "sin": "sloth",
+    "attackType": "blunt",
+    "resourceCost": {
+      "sloth": 4,
+      "gloom": 1,
+      "pride": 2
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20504,
+    "sinnerId": 5,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Capote",
+    "nameKo": "카포테",
+    "rarity": "he",
+    "sin": "wrath",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 2,
+      "lust": 1,
+      "sloth": 2
+    },
+    "season": 2,
+    "updatedDate": 20230601
+  },
+  {
+    "id": 20505,
+    "sinnerId": 5,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Regret",
+    "nameKo": "후회",
+    "rarity": "teth",
+    "sin": "wrath",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 3,
+      "pride": 2
+    },
+    "season": 9101,
+    "updatedDate": 20231026
+  },
+  {
+    "id": 20506,
+    "sinnerId": 5,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Electric Screaming",
+    "nameKo": "전기울음",
+    "rarity": "teth",
+    "sin": "envy",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 1,
+      "envy": 4
+    },
+    "season": 4,
+    "updatedDate": 20240411
+  },
+  {
+    "id": 20507,
+    "sinnerId": 5,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Yearning-Mircalla",
+    "nameKo": "갈망-미르칼라",
+    "rarity": "waw",
+    "sin": "lust",
+    "attackType": "pierce",
+    "resourceCost": {
+      "lust": 4,
+      "pride": 3,
+      "envy": 4
+    },
+    "season": 5,
+    "updatedDate": 20241024
+  },
+  {
+    "id": 20508,
+    "sinnerId": 5,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Crushbound Past",
+    "nameKo": "분쇄될 과거",
+    "rarity": "waw",
+    "sin": "sloth",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 2,
+      "lust": 2,
+      "sloth": 6,
+      "envy": 1
+    },
+    "season": 6,
+    "updatedDate": 20250731
+  },
+  {
+    "id": 20509,
+    "sinnerId": 5,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Shadow-vested Bladesinger [着影揮刀]",
+    "nameKo": "착영휘도[着影揮刀]",
+    "rarity": "he",
+    "sin": "pride",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 1,
+      "pride": 4,
+      "envy": 1
+    },
+    "season": 7,
+    "updatedDate": 20260611
+  },
+  {
+    "id": 20601,
+    "sinnerId": 6,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Land of Illusion",
+    "nameKo": "허환경",
+    "rarity": "zayin",
+    "sin": "gloom",
+    "attackType": "blunt",
+    "resourceCost": {
+      "lust": 1,
+      "gloom": 5
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20602,
+    "sinnerId": 6,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Roseate Desire",
+    "nameKo": "분홍욕망",
+    "rarity": "teth",
+    "sin": "lust",
+    "attackType": "pierce",
+    "resourceCost": {
+      "lust": 4,
+      "envy": 2
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20603,
+    "sinnerId": 6,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Dimension Shredder",
+    "nameKo": "차원찢개",
+    "rarity": "he",
+    "sin": "pride",
+    "attackType": "slash",
+    "resourceCost": {
+      "gluttony": 3,
+      "pride": 3
+    },
+    "season": 0,
+    "updatedDate": 20230518
+  },
+  {
+    "id": 20604,
+    "sinnerId": 6,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Soda",
+    "nameKo": "소다",
+    "rarity": "teth",
+    "sin": "envy",
+    "attackType": "blunt",
+    "resourceCost": {
+      "gluttony": 3,
+      "gloom": 2,
+      "envy": 2
+    },
+    "season": 2,
+    "updatedDate": 20230727
+  },
+  {
+    "id": 20606,
+    "sinnerId": 6,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Cavernous Wailing",
+    "nameKo": "낮은울음",
+    "rarity": "teth",
+    "sin": "sloth",
+    "attackType": "blunt",
+    "resourceCost": {
+      "sloth": 3,
+      "gloom": 3,
+      "pride": 2
+    },
+    "season": 0,
+    "updatedDate": 20240530
+  },
+  {
+    "id": 20607,
+    "sinnerId": 6,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Lasso",
+    "nameKo": "올가미",
+    "rarity": "teth",
+    "sin": "gluttony",
+    "attackType": "blunt",
+    "resourceCost": {
+      "lust": 1,
+      "gluttony": 4,
+      "pride": 1
+    },
+    "season": 5,
+    "updatedDate": 20241017
+  },
+  {
+    "id": 20609,
+    "sinnerId": 6,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "To Remain Oneself [宁作吾]",
+    "nameKo": "영작오 [宁作吾]",
+    "rarity": "he",
+    "sin": "pride",
+    "attackType": "slash",
+    "resourceCost": {
+      "sloth": 1,
+      "gloom": 2,
+      "pride": 4
+    },
+    "season": 8000,
+    "updatedDate": 20250925
+  },
+  {
+    "id": 20701,
+    "sinnerId": 7,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Bodysack",
+    "nameKo": "시체자루",
+    "rarity": "zayin",
+    "sin": "envy",
+    "attackType": "blunt",
+    "resourceCost": {
+      "lust": 2,
+      "envy": 2
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20702,
+    "sinnerId": 7,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Telepole",
+    "nameKo": "전봇대",
+    "rarity": "he",
+    "sin": "envy",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 3,
+      "lust": 2,
+      "envy": 3
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20703,
+    "sinnerId": 7,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "AEDD",
+    "rarity": "teth",
+    "sin": "gloom",
+    "attackType": "blunt",
+    "resourceCost": {
+      "gloom": 3,
+      "envy": 2
+    },
+    "season": 2,
+    "updatedDate": 20230608
+  },
+  {
+    "id": 20704,
+    "sinnerId": 7,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Ya Śūnyatā Tad Rūpam",
+    "nameKo": "공즉시색",
+    "rarity": "he",
+    "sin": "lust",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 2,
+      "lust": 2,
+      "sloth": 2,
+      "gloom": 2
+    },
+    "season": 0,
+    "updatedDate": 20231012
+  },
+  {
+    "id": 20705,
+    "sinnerId": 7,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Holiday",
+    "nameKo": "홀리데이",
+    "rarity": "zayin",
+    "sin": "gluttony",
+    "attackType": "blunt",
+    "resourceCost": {
+      "envy": 2,
+      "gluttony": 3
+    },
+    "season": 3,
+    "updatedDate": 20231228
+  },
+  {
+    "id": 20706,
+    "sinnerId": 7,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Binds",
+    "nameKo": "구속",
+    "rarity": "waw",
+    "sin": "gloom",
+    "attackType": "blunt",
+    "resourceCost": {
+      "lust": 2,
+      "gloom": 4,
+      "pride": 2,
+      "envy": 3
+    },
+    "season": 4,
+    "updatedDate": 20240411
+  },
+  {
+    "id": 20707,
+    "sinnerId": 7,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Fell Bullet",
+    "nameKo": "흉탄",
+    "rarity": "teth",
+    "sin": "pride",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 1,
+      "pride": 3,
+      "envy": 2
+    },
+    "season": 0,
+    "updatedDate": 20240725
+  },
+  {
+    "id": 20708,
+    "sinnerId": 7,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Asymmetrical Inertia",
+    "nameKo": "쏠린 관성",
+    "rarity": "he",
+    "sin": "sloth",
+    "attackType": "blunt",
+    "resourceCost": {
+      "sloth": 2,
+      "gloom": 1,
+      "pride": 2,
+      "envy": 2
+    },
+    "season": 0,
+    "updatedDate": 20241128
+  },
+  {
+    "id": 20801,
+    "sinnerId": 8,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Snagharpoon",
+    "nameKo": "작살박이",
+    "rarity": "zayin",
+    "sin": "gloom",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 2,
+      "gloom": 2
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20802,
+    "sinnerId": 8,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Roseate Desire",
+    "nameKo": "분홍욕망",
+    "rarity": "teth",
+    "sin": "lust",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 1,
+      "lust": 4
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20803,
+    "sinnerId": 8,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Ardor Blossom Star",
+    "nameKo": "홍염살",
+    "rarity": "he",
+    "sin": "wrath",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 4,
+      "lust": 2,
+      "envy": 1
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20804,
+    "sinnerId": 8,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Capote",
+    "nameKo": "카포테",
+    "rarity": "teth",
+    "sin": "wrath",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 2,
+      "lust": 2,
+      "sloth": 1
+    },
+    "season": 2,
+    "updatedDate": 20230601
+  },
+  {
+    "id": 20806,
+    "sinnerId": 8,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Wingbeat",
+    "nameKo": "날갯짓",
+    "rarity": "he",
+    "sin": "gluttony",
+    "attackType": "slash",
+    "resourceCost": {
+      "lust": 1,
+      "gluttony": 3,
+      "pride": 2
+    },
+    "season": 9103,
+    "updatedDate": 20240502
+  },
+  {
+    "id": 20807,
+    "sinnerId": 8,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Bygone Days",
+    "nameKo": "지난 날",
+    "rarity": "teth",
+    "sin": "gloom",
+    "attackType": "slash",
+    "resourceCost": {
+      "lust": 2,
+      "sloth": 1,
+      "gloom": 3
+    },
+    "season": 0,
+    "updatedDate": 20240919
+  },
+  {
+    "id": 20808,
+    "sinnerId": 8,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Christmas Nightmare",
+    "nameKo": "크리스마스 악몽",
+    "rarity": "he",
+    "sin": "sloth",
+    "attackType": "blunt",
+    "resourceCost": {
+      "sloth": 4,
+      "gluttony": 1,
+      "pride": 2
+    },
+    "season": 5,
+    "updatedDate": 20241226
+  },
+  {
+    "id": 20810,
+    "sinnerId": 8,
+    "slotId": 10,
+    "teamCodeEligible": true,
+    "name": "Tidal Elegy",
+    "nameKo": "파도의 만가",
+    "rarity": "he",
+    "sin": "gloom",
+    "attackType": "blunt",
+    "resourceCost": {
+      "gloom": 4,
+      "pride": 2
+    },
+    "season": 8000,
+    "updatedDate": 20250925
+  },
+  {
+    "id": 20901,
+    "sinnerId": 9,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "What is Cast",
+    "nameKo": "던져지는 것",
+    "rarity": "zayin",
+    "sin": "pride",
+    "attackType": "slash",
+    "resourceCost": {
+      "gloom": 1,
+      "pride": 3
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20902,
+    "sinnerId": 9,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "4th Match Flame",
+    "nameKo": "4번째 성냥불",
+    "rarity": "he",
+    "sin": "wrath",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 3,
+      "pride": 2,
+      "envy": 1
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20903,
+    "sinnerId": 9,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Rime Shank",
+    "nameKo": "얼음다리",
+    "rarity": "teth",
+    "sin": "gloom",
+    "attackType": "blunt",
+    "resourceCost": {
+      "gloom": 5,
+      "envy": 3
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 20905,
+    "sinnerId": 9,
+    "slotId": 5,
+    "teamCodeEligible": true,
+    "name": "Pursuance",
+    "nameKo": "집행",
+    "rarity": "he",
+    "sin": "sloth",
+    "attackType": "slash",
+    "resourceCost": {
+      "sloth": 4,
+      "pride": 3
+    },
+    "season": 0,
+    "updatedDate": 20231214
+  },
+  {
+    "id": 20906,
+    "sinnerId": 9,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Sanguine Desire",
+    "nameKo": "핏빛욕망",
+    "rarity": "waw",
+    "sin": "lust",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 1,
+      "lust": 3,
+      "pride": 3,
+      "envy": 3
+    },
+    "season": 9103,
+    "updatedDate": 20240502
+  },
+  {
+    "id": 20907,
+    "sinnerId": 9,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Hex Nail",
+    "nameKo": "저주못",
+    "rarity": "he",
+    "sin": "envy",
+    "attackType": "slash",
+    "resourceCost": {
+      "lust": 2,
+      "pride": 1,
+      "envy": 4
+    },
+    "season": 5,
+    "updatedDate": 20241024
+  },
+  {
+    "id": 20908,
+    "sinnerId": 9,
+    "slotId": 8,
+    "teamCodeEligible": true,
+    "name": "Indicant's Trial",
+    "nameKo": "지정 재판",
+    "rarity": "waw",
+    "sin": "wrath",
+    "attackType": "pierce",
+    "resourceCost": {
+      "wrath": 7,
+      "pride": 3
+    },
+    "season": 5,
+    "updatedDate": 20250417
+  },
+  {
+    "id": 20909,
+    "sinnerId": 9,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Into the Sunset",
+    "nameKo": "노을 속으로",
+    "rarity": "zayin",
+    "sin": "lust",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 2,
+      "lust": 3
+    },
+    "season": 7,
+    "updatedDate": 20260430
+  },
+  {
+    "id": 21001,
+    "sinnerId": 10,
+    "slotId": 1,
+    "teamCodeEligible": true,
+    "name": "Branch of Knowledge",
+    "nameKo": "지식나무의 가지",
+    "rarity": "zayin",
+    "sin": "gluttony",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 1,
+      "gluttony": 3
+    },
+    "season": 0,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 21002,
+    "sinnerId": 10,
+    "slotId": 2,
+    "teamCodeEligible": true,
+    "name": "Impending Day",
+    "nameKo": "다가올날",
+    "rarity": "teth",
+    "sin": "wrath",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 3,
+      "lust": 2
+    },
+    "season": 1,
+    "updatedDate": 20230227
+  },
+  {
+    "id": 21003,
+    "sinnerId": 10,
+    "slotId": 3,
+    "teamCodeEligible": true,
+    "name": "Lifetime Stew",
+    "nameKo": "평생 스튜",
+    "rarity": "teth",
+    "sin": "lust",
+    "attackType": "blunt",
+    "resourceCost": {
+      "wrath": 3,
+      "lust": 2,
+      "gluttony": 1
+    },
+    "season": 1,
+    "updatedDate": 20230420
+  },
+  {
+    "id": 21004,
+    "sinnerId": 10,
+    "slotId": 4,
+    "teamCodeEligible": true,
+    "name": "Lantern",
+    "nameKo": "초롱",
+    "rarity": "he",
+    "sin": "gluttony",
+    "attackType": "slash",
+    "resourceCost": {
+      "lust": 1,
+      "gluttony": 4,
+      "pride": 2
+    },
+    "season": 0,
+    "updatedDate": 20231005
+  },
+  {
+    "id": 21006,
+    "sinnerId": 10,
+    "slotId": 6,
+    "teamCodeEligible": true,
+    "name": "Cavernous Wailing",
+    "nameKo": "낮은울음",
+    "rarity": "zayin",
+    "sin": "gloom",
+    "attackType": "blunt",
+    "resourceCost": {
+      "lust": 1,
+      "sloth": 2,
+      "gloom": 3
+    },
+    "season": 0,
+    "updatedDate": 20240530
+  },
+  {
+    "id": 21007,
+    "sinnerId": 10,
+    "slotId": 7,
+    "teamCodeEligible": true,
+    "name": "Hex Nail",
+    "nameKo": "저주못",
+    "rarity": "teth",
+    "sin": "envy",
+    "attackType": "pierce",
+    "resourceCost": {
+      "lust": 2,
+      "pride": 2,
+      "envy": 2
+    },
+    "season": 5,
+    "updatedDate": 20241024
+  },
+  {
+    "id": 21009,
+    "sinnerId": 10,
+    "slotId": 9,
+    "teamCodeEligible": true,
+    "name": "Harmony",
+    "nameKo": "하모니",
+    "rarity": "he",
+    "sin": "wrath",
+    "attackType": "slash",
+    "resourceCost": {
+      "wrath": 3,
+      "lust": 2,
+      "sloth": 1,
+      "pride": 1,
+      "envy": 1
+    },
+    "season": 9108,
+    "updatedDate": 20260305
+  }
+]
